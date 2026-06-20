@@ -1,0 +1,650 @@
+1
+Mục đích chính của việc áp dụng các công cụ vào quy trình kiểm thử tự động là gì ở trang 2?
+
+✓ Đúng
+A.
+Thay thế hoàn toàn vai trò quản lý và ra quyết định của các Test Manager.
+B.
+Giải phóng kỹ sư khỏi công việc buồn tẻ, lặp đi lặp lại, đẩy nhanh quá trình và nâng cao chất lượng.
+Đáp án đúng
+C.
+Tăng số lượng dòng mã nguồn được lập trình viên viết ra trong chương trình chính.
+D.
+Loại bỏ hoàn toàn giai đoạn phân tích và thiết kế kịch bản kiểm thử ban đầu.
+2
+Ưu điểm nào sau đây thuộc về phương pháp kiểm thử tự động được liệt kê ở trang 3?
+
+✓ Đúng
+A.
+Tính hiệu quả, độ tin cậy, cải thiện chất lượng, tốc độ cực nhanh, tái sử dụng, tính toàn diện cao.
+Đáp án đúng
+B.
+Chi phí tuyển dụng nhân lực thấp hơn rất nhiều so với kiểm thử thủ công truyền thống.
+C.
+Không đòi hỏi các kỹ sư phải có bất kỳ kinh nghiệm hay kỹ năng lập trình mã nguồn nào.
+D.
+Thời gian chuẩn bị kịch bản thử nghiệm ngắn hơn so với phương pháp manual test.
+3
+Nhược điểm nào sau đây của kiểm thử tự động được nhắc đến ở trang 4?
+
+✓ Đúng
+A.
+Làm giảm đáng kể độ tin cậy và tính toàn diện của quy trình kiểm tra chất lượng.
+B.
+Khiến hệ thống máy chủ bị tiêu tốn nhiều tài nguyên bộ nhớ RAM và CPU hơn.
+C.
+Chi phí cao cho tool kiểm auto, chi phí lương nhân lực cao hơn, cần kinh nghiệm lập trình.
+Đáp án đúng
+D.
+Không thể áp dụng để chạy một lượng lớn các ca kiểm thử trong thời gian ngắn.
+4
+Trong trường hợp nào chúng ta nên ưu tiên áp dụng Automation test ở trang 5?
+
+✓ Đúng
+A.
+Những dự án có tính năng thay đổi liên tục hàng ngày và giao diện chưa ổn định.
+B.
+Re-Test và test hồi qui, hoặc chạy 1 lượng lớn testcase trong thời gian ngắn, test lặp lại.
+Đáp án đúng
+C.
+Giai đoạn đầu của việc khảo sát hiện trạng và đánh giá tính khả thi của dự án.
+D.
+Khi kiểm thử viên chỉ muốn kiểm tra giao diện đồ họa một cách ngẫu nhiên bằng mắt.
+5
+Trường hợp nào sau đây phù hợp để triển khai kiểm thử tự động ở trang 5 và trang 6?
+
+✓ Đúng
+A.
+Các dự án có đặc điểm kỹ thuật mập mờ, thường xuyên bị thay đổi bởi khách hàng.
+B.
+Dự án chỉ cần chạy thử nghiệm một lần duy nhất rồi tiến hành bàn giao sản phẩm.
+C.
+Khi kiểm thử viên muốn thực hiện quy trình gỡ lỗi (debug) trực tiếp cho lập trình viên.
+D.
+Dự án ổn định, tính năng rõ ràng, test nhiều môi trường, performance test hoặc load test.
+Đáp án đúng
+6
+Theo sơ đồ "Qui trình autotest" ở trang 7, khi kết quả kiểm thử chưa thỏa mức độ bao phủ yêu cầu phần mềm, hệ thống sẽ tiến hành cập nhật lại bước nào?
+
+— Bỏ qua
+A.
+Quay trở lại bước Lập kế hoạch Kiểm thử.
+Đáp án đúng
+B.
+Quay trở lại bước Phát triển test script.
+C.
+Chuyển thẳng sang bước Đánh giá kết quả kiểm thử.
+D.
+Khởi chạy lại bước Thực hiện kiểm thử tự động.
+7
+Theo quy trình autotest, khi gặp lỗi thiết kế sai yêu cầu thì cần cập nhật lại bước nào ở trang 7?
+
+— Bỏ qua
+A.
+Bước lập kế hoạch kiểm thử tổng thể.
+B.
+Bước thiết kế ca kiểm thử.
+Đáp án đúng
+C.
+Bước phát triển đoạn mã test script.
+D.
+Bước thực hiện kiểm thử tự động.
+8
+Chu trình phản hồi quy trình autotest quy định việc cập nhật khi gặp lỗi do phát triển test script sẽ tác động trực tiếp vào bước nào ở trang 7?
+
+— Bỏ qua
+A.
+Bước thiết kế ca kiểm thử hệ thống.
+B.
+Bước phát triển test script.
+Đáp án đúng
+C.
+Bước thực hiện kiểm thử tự động.
+D.
+Bước đánh giá kết quả kiểm thử.
+9
+Khái niệm "TestScript" được định nghĩa là gì ở trang 8?
+
+— Bỏ qua
+A.
+Nhóm mã lệnh đặc tả kịch bản dùng để tự động hóa một trình tự kiểm thử.
+Đáp án đúng
+B.
+Bản tài liệu hướng dẫn người dùng cách cài đặt ứng dụng vào máy tính.
+C.
+Sơ đồ kiến trúc mô tả mối quan hệ giữa các bảng trong cơ sở dữ liệu.
+D.
+Bản báo cáo tổng hợp tiến độ sửa lỗi của các lập trình viên phát triển.
+10
+Cách thức tạo ra một đoạn mã kịch bản TestScript trong thực tế là gì ở trang 8?
+
+— Bỏ qua
+A.
+Chỉ có thể được viết hoàn toàn bằng tay bởi các chuyên gia công nghệ thông tin.
+B.
+Chỉ có thể được sinh ra tự động bởi phần mềm máy tính khi quét tệp tin.
+C.
+Có thể tạo thủ công hoặc tạo tự động từ công cụ hỗ trợ kiểm thử.
+Đáp án đúng
+D.
+Do khách hàng sử dụng cuối cùng tự biên soạn bằng văn bản thuần túy.
+11
+Đặc điểm tổng quan của công cụ kiểm thử Selenium là gì ở trang 9?
+
+— Bỏ qua
+A.
+Là công cụ hỗ trợ auto WebUI Test nguồn mở, hỗ trợ Add-on, đa ngôn ngữ.
+Đáp án đúng
+B.
+Là một framework tính phí chuyên dùng để kiểm thử cấu trúc code hộp trắng.
+C.
+Chỉ hỗ trợ một ngôn ngữ lập trình duy nhất là Java trên trình duyệt Chrome.
+D.
+Là phần mềm chuyên dụng để đo lường độ hao mòn phần cứng của máy chủ mạng.
+12
+Ngôn ngữ lập trình nào sau đây ĐƯỢC Selenium hỗ trợ để tạo kịch bản test ở trang 9?
+
+— Bỏ qua
+A.
+Ngôn ngữ lập trình Pascal cổ điển.
+B.
+Ngôn ngữ truy vấn dữ liệu SQL hệ thống.
+C.
+Các ngôn ngữ Java, Python, C#, Ruby, JavaScript, PHP, Perl.
+Đáp án đúng
+D.
+Ngôn ngữ mô tả phần cứng VHDL chuyên sâu.
+13
+Danh sách các thành phần cốt lõi cấu thành nên bộ công cụ Selenium Suite ở trang 10 bao gồm?
+
+— Bỏ qua
+A.
+Selenium Core, Selenium IDE, MSTest, xUnit, Jmeter.
+B.
+Selenium Core, Fiddler, Postman, Jmeter, LoadRunner.
+C.
+Core, IDE, RC, Grid, WebDriver.
+Đáp án đúng
+D.
+Selenium IDE, WebDriver, NUnit, JUnit, Telerik.
+14
+Theo sơ đồ tiến hóa của bộ Selenium Suite ở trang 11, hai thành phần nào đã được sáp nhập (Merged) lại với nhau để tạo thành phiên bản Selenium 2?
+
+— Bỏ qua
+A.
+Selenium IDE và Selenium Grid.
+B.
+Selenium Core và Selenium RC.
+C.
+Selenium RC và WebDriver.
+Đáp án đúng
+D.
+WebDriver và Selenium Grid.
+15
+Đặc điểm và môi trường thực thi của thành phần Selenium Core là gì ở trang 12?
+
+— Bỏ qua
+A.
+Thư viện javascript, tự động hóa ứng dụng web, thực thi bên trong trình duyệt.
+Đáp án đúng
+B.
+Đoạn mã mã nguồn C# chạy độc lập trên môi trường hệ điều hành Windows console.
+C.
+Giao diện đồ họa cho phép người dùng bấm nút ghi và phát lại kịch bản test case.
+D.
+Hệ thống máy chủ phân tán giúp chạy song song nhiều ca kiểm thử cùng một lúc.
+16
+Bản chất và tính năng nổi bật của thành phần Selenium IDE là gì ở trang 13?
+
+— Bỏ qua
+A.
+Là thư viện API hướng đối tượng cung cấp các giao diện lập trình ngắn gọn.
+B.
+Là hệ thống máy chủ điều khiển từ xa hỗ trợ chạy test trên nhiều hệ điều hành.
+C.
+Công cụ đồ họa của Selenium, cho phép Record/Playback 1 test script, là add on trình duyệt.
+Đáp án đúng
+D.
+Là framework viết hoàn toàn bằng ngôn ngữ C# chuyên dùng cho Unit Testing.
+17
+Trong bảng giao diện Selenium IDE ở trang 15, Command "open" nhận tham số Target nào?
+
+— Bỏ qua
+A.
+Nhận giá trị đường dẫn URL hệ thống dạng /nunit/nunit/releases/tag/v3.12.
+Đáp án đúng
+B.
+Nhận chỉ số kích thước độ phân giải của màn hình đồ họa hiển thị là 1277x624.
+C.
+Nhận chuỗi thuộc tính định danh duy nhất của ô nhập liệu password hệ thống.
+D.
+Nhận tên của nút bấm thực hiện hành động cam kết dữ liệu đăng nhập hệ thống.
+18
+Trong kịch bản Testlogin của Selenium IDE, Command "type" với Target "id=login_field" nhận giá trị (Value) nào ở trang 15?
+
+— Bỏ qua
+A.
+Nhận chuỗi văn bản ký tự dạng mật khẩu mã hóa là sasdasd.
+B.
+Nhận chuỗi văn bản địa chỉ thư điện tử đầu vào là asdad@aadad.com.
+Đáp án đúng
+C.
+Nhận hành động click chuột trái vào dòng chữ liên kết Sign in.
+D.
+Để trống hoàn toàn không truyền bất kỳ giá trị tham số nào vào ô.
+19
+Nhật ký log hiển thị trạng thái "click on name=commit OK" ở mốc thời gian nào ở trang 15?
+
+— Bỏ qua
+A.
+Mốc thời gian hệ thống ghi nhận là 11:06:46.
+B.
+Mốc thời gian hệ thống ghi nhận là 11:06:45.
+Đáp án đúng
+C.
+Mốc thời gian hệ thống ghi nhận là 11:06:47.
+D.
+Mốc thời gian hệ thống ghi nhận là 11:06:44.
+20
+Bản chất của thành phần Selenium RC (Remote Control) được định nghĩa là gì ở trang 17?
+
+— Bỏ qua
+A.
+Framework kiểm thử chạy tự động, hỗ trợ nhiều ngôn ngữ C#, Java, PHP, Python, Perl, Ruby.
+Đáp án đúng
+B.
+Tiện ích mở rộng cài đặt trực tiếp vào trình duyệt để ghi lại hành vi bấm chuột.
+C.
+Thư viện API hướng đối tượng giúp tối ưu hóa thời gian biên dịch mã nguồn của hàm.
+D.
+Công cụ đo độ tải và hiệu năng sử dụng tài nguyên tĩnh dạng HTML và Javascript.
+21
+Sơ đồ kiến trúc Selenium RC ở trang 18 chỉ ra thành phần trung gian nào kết nối giữa Client mã lệnh (Java, Ruby, .Net) và các Trình duyệt (IE, Firefox, Safari)?
+
+— Bỏ qua
+A.
+Máy chủ cơ sở dữ liệu SQL Server.
+B.
+Trình điều khiển tự động WebDriver.
+C.
+Remote Control Server.
+Đáp án đúng
+D.
+Framework kiểm thử đơn vị NUnit.
+22
+Đặc điểm kỹ thuật cốt lõi của thành phần Selenium WebDriver là gì ở trang 19?
+
+— Bỏ qua
+A.
+Là add on đồ họa chỉ chạy được trên một trình duyệt duy nhất là Internet Explorer.
+B.
+Thư viện API hỗ trợ nhiều ngôn ngữ, giao diện ngắn gọn, hỗ trợ nhiều trình duyệt, hướng đối tượng.
+Đáp án đúng
+C.
+Tập hợp các đoạn mã javascript thực thi trực tiếp bên trong nhân của trình duyệt web.
+D.
+Công cụ điều khiển từ xa bắt buộc phải có sự hiện diện của thành phần RC Server.
+23
+Trong đoạn mã nguồn C# sử dụng Selenium WebDriver ở trang 20, dòng lệnh khởi tạo đối tượng "driver" cho trình duyệt Firefox được viết như thế nào?
+
+— Bỏ qua
+A.
+OpenQA.Selenium.IWebDriver driver = new OpenQA.Selenium.Chrome.ChromeWebDriver();
+B.
+OpenQA.Selenium.IWebDriver driver = new OpenQA.Selenium.Firefox.FirefoxWebDriver();
+Đáp án đúng
+C.
+IWebDriver driver = Selenium.WebDriver.CreateFirefoxDriver(baseURL);
+D.
+FirefoxDriver driver = new WebDriver.Navigate().GoToUrl(baseURL);
+24
+Câu lệnh "driver.FindElement(By.LinkText("Downloads")).Click();" trong đoạn mã nhằm thực hiện hành động nào ở trang 20?
+
+— Bỏ qua
+A.
+Xóa sạch toàn bộ dữ liệu chữ đang có trong ô nhập liệu có định danh là Downloads.
+B.
+Tìm phần tử giao diện hiển thị dòng chữ Downloads và kích hoạt hành động click chuột.
+Đáp án đúng
+C.
+Truyền chuỗi ký tự văn bản có nội dung "Downloads" vào ô tìm kiếm của trang web.
+D.
+Điều hướng trình duyệt quay trở lại trang chủ được định nghĩa trong biến baseURL.
+25
+Danh sách các Interface và class thông dụng trong thư viện Selenium WebDriver bao gồm những gì ở trang 21?
+
+— Bỏ qua
+A.
+IWebDriver, ITargetLocator, INavigation, IWebElement, WebDriverWait.
+Đáp án đúng
+B.
+Assert, TestFixture, SetUp, TearDown, ExpectedException.
+C.
+Thread Group, HTTP Request, Sampler, Listener, Graph Results.
+D.
+HTTP header, HTTP Verb, Status code, Response code, HTTP body.
+26
+Công cụ NUnit được định nghĩa là gì trong tài liệu ở trang 22?
+
+— Bỏ qua
+A.
+Là phần mềm trả phí bản quyền chuyên dùng để đo lường hiệu năng của trang web.
+B.
+Là một tiện ích mở rộng hỗ trợ tính năng record và playback trên trình duyệt Firefox.
+C.
+Framework miễn phí dùng khá rộng rãi trong Unit Testing dành cho .NET, viết bằng C#.
+Đáp án đúng
+D.
+Hệ thống máy chủ điều khiển từ xa hỗ trợ kiểm thử giao diện đồ họa người dùng.
+27
+Khẳng định nào phản ánh đúng đặc điểm của framework NUnit được nhắc đến ở trang 23?
+
+— Bỏ qua
+A.
+Không phải là giao diện tự động kiểm tra, không phải là một ngôn ngữ kịch bản.
+Đáp án đúng
+B.
+Chạy qua kiểm tra toàn bộ có nghĩa là phần mềm đã được kiểm tra hoàn chỉnh 100%.
+C.
+Là một ngôn ngữ kịch bản đời mới giúp thay thế hoàn toàn cho ngôn ngữ lập trình C#.
+D.
+Tự động sửa sạch toàn bộ các lỗi logic xuất hiện bên trong các file của dự án.
+28
+Sơ đồ phân cấp cấu trúc các thuộc tính của thư viện NUnit ở trang 24 quy định thành phần "Test suite" bao bọc trực tiếp thuộc tính nào đầu tiên?
+
+— Bỏ qua
+A.
+Thuộc tính đánh giá điều kiện ca kiểm thử (Test case).
+B.
+Thuộc tính thiết lập cấu trúc tổng thể TestFixtureSetUp.
+Đáp án đúng
+C.
+Thuộc tính giải phóng tài nguyên sau khi test TearDown.
+D.
+Thuộc tính khởi tạo dữ liệu ban đầu cho phương thức SetUp.
+29
+Khối cấu trúc "Test fixture" nằm bên trong sơ đồ NUnit bao gồm các thuộc tính nào theo thứ tự từ trên xuống ở trang 24?
+
+— Bỏ qua
+A.
+TestFixtureSetUp --> SetUp --> Test case --> TestFixtureTearDown.
+B.
+SetUp --> Test case --> TearDown.
+Đáp án đúng
+C.
+Test case --> SetUp --> TearDown --> TestFixtureTearDown.
+D.
+TestFixtureSetUp --> Test case --> TestFixtureTearDown.
+30
+Thuộc tính `[TestFixture]` trong thư viện NUnit được dùng để làm gì ở trang 25?
+
+— Bỏ qua
+A.
+Dùng để đánh dấu một phương thức cụ thể là một hàm kiểm thử thuật toán.
+B.
+Chỉ ra một kết quả bình thường hệ thống khi có ngoại lệ dữ liệu đưa vào.
+C.
+Dùng để đánh dấu 1 class là test class (lớp chứa các hàm kiểm thử).
+Đáp án đúng
+D.
+Đánh dấu một phương thức sẽ tự động gọi trước khi một test case được gọi.
+31
+Đoạn code mẫu ở trang 25 đặt thuộc tính `[TestFixture]` tại vị trí nào cấu trúc?
+
+— Bỏ qua
+A.
+Ngay phía trên dòng khai báo lớp công khai public class TestMT.
+Đáp án đúng
+B.
+Ngay phía trên dòng khai báo không gian tên namespace TestMayTinh.
+C.
+Ngay phía trên phương thức kiểm thử cộng public void TestAdd().
+D.
+Bên trong nội dung của khối lệnh thực thi phương thức Assert.AreEqual.
+32
+Thuộc tính `[Test]` trong thư viện NUnit có vai trò gì ở trang 26?
+
+— Bỏ qua
+A.
+Đánh dấu một lớp đối tượng là lớp chứa mã nguồn của chương trình chính.
+B.
+Dùng để đánh dấu 1 phương thức (test method) là phương thức kiểm thử.
+Đáp án đúng
+C.
+Ép buộc hệ thống phải bỏ qua phương thức này khi tiến hành bấm nút Run.
+D.
+Khởi tạo đối tượng máy tính mới trước khi chạy các câu lệnh khẳng định.
+33
+Câu lệnh "Assert.AreEqual(10, m.AddValue(5, 5));" ở trang 26 mang ý nghĩa gì?
+
+— Bỏ qua
+A.
+Khẳng định rằng kết quả thực tế của hàm AddValue khi truyền vào số 5 và số 5 phải ra số không.
+B.
+Khẳng định rằng kết quả thực tế của hàm AddValue khi truyền số 5 và 5 phải bằng số mong đợi là 10.
+Đáp án đúng
+C.
+Ép buộc hàm AddValue phải văng ra lỗi ngoại lệ ArgumentException để giao diện báo màu xanh.
+D.
+Đo lường tổng số thời gian thực thi của hàm AddValue tính bằng đơn vị mili giây.
+34
+Ý nghĩa của thuộc tính `[SetUp]` trong quy trình chạy các ca kiểm thử NUnit là gì ở trang 27?
+
+— Bỏ qua
+A.
+Đánh dấu một phương thức sẽ gọi trước khi một test case được gọi.
+Đáp án đúng
+B.
+Đánh dấu một phương thức sẽ tự động chạy sau khi một test case kết thúc.
+C.
+Khởi chạy duy nhất một lần duy nhất trước toàn bộ tất cả các lớp kiểm thử.
+D.
+Cho phép người dùng bỏ qua hoàn toàn phương thức kiểm thử thuật toán hiện tại.
+35
+Thuộc tính `[TearDown]` hoạt động theo cơ chế nào được mô tả ở trang 27?
+
+— Bỏ qua
+A.
+Hoạt động hoàn toàn tương tự như thuộc tính TestFixtureSetup mức hệ thống.
+B.
+Chạy trước khi phương thức thiết lập dữ liệu ban đầu SetUp được kích hoạt.
+C.
+Hoạt động theo cơ chế hoàn toàn ngược lại với thuộc tính setup.
+Đáp án đúng
+D.
+Đánh dấu class hiện tại bị bỏ qua không tham gia vào tiến trình test.
+36
+Thuộc tính `[TestFixtureSetUp]` khác thuộc tính `[SetUp]` ở điểm cốt lõi nào ở trang 27?
+
+— Bỏ qua
+A.
+Tương tự như setup nhưng ở mức gọi 1 lần sau đó các hàm sẽ được gọi.
+Đáp án đúng
+B.
+Bắt buộc phải viết bên trong nội dung của các phương thức kiểm thử đơn vị.
+C.
+Chỉ có tác dụng chặn các lỗi ngoại lệ liên quan đến định dạng dữ liệu chữ.
+D.
+Hoạt động theo cơ chế ngược lại hoàn toàn với thuộc tính TestFixture TearDown.
+37
+Thuộc tính `[ExpectedException]` dùng để kiểm tra kịch bản nào của hệ thống ở trang 28?
+
+— Bỏ qua
+A.
+Kiểm tra đường đi thành công của hệ thống khi nhận dữ liệu đầu vào hợp lệ.
+B.
+Đánh giá tính ổn định của giao diện đồ họa người dùng khi có lỗi mạng.
+C.
+Chỉ ra một kết quả bình thường khi có ngoại lệ đưa vào, nếu sai ngoại lệ thì test thất bại.
+Đáp án đúng
+D.
+Đánh dấu một ca kiểm thử bị lỗi thời và cần phải loại bỏ khỏi dự án dự án.
+38
+Vai trò của thuộc tính `[Ignore]` được định nghĩa ra sao ở trang 28?
+
+— Bỏ qua
+A.
+Đánh dấu 1 test hay 1 TestFixture bị bỏ qua sẽ gây ra các test khác không chạy.
+Đáp án đúng
+B.
+Cho phép phân chia các ca kiểm thử thành các nhóm phạm trù độc lập khác nhau.
+C.
+Kiểm tra xem danh sách mảng dữ liệu đầu vào có bị rỗng hoàn toàn hay không.
+D.
+Khẳng định tính bằng nhau tuyệt đối giữa hai đối tượng được so sánh hệ thống.
+39
+Phương thức tĩnh `Assert.IsTrue` và `Assert.IsFalse` thực hiện đánh giá điều gì ở trang 29?
+
+— Bỏ qua
+A.
+Kiểm tra xem giá trị của đối tượng truyền vào có bị rỗng hoặc bằng null hay không.
+B.
+Đánh giá luận lý đúng (True) hoặc đánh giá luận lý sai (False) cho ca test.
+Đáp án đúng
+C.
+So sánh xem hai đối tượng vùng nhớ có trỏ chung vào một địa chỉ hay không.
+D.
+Chủ động đánh dấu ca kiểm thử đang ở trạng thái nghi ngờ cần xem xét lại.
+40
+Phương thức tĩnh nào của lớp Assert dùng để xác nhận một danh sách là rỗng ở trang 29?
+
+— Bỏ qua
+A.
+Phương thức tĩnh Assert.IsNull.
+B.
+Phương thức tĩnh Assert.IsNotNull.
+C.
+Phương thức tĩnh Assert.AreSame.
+D.
+Phương thức tĩnh Assert.IsEmpty.
+Đáp án đúng
+41
+Hai công cụ có tính năng tương tự như NUnit được liệt kê ở trang 30 là gì?
+
+— Bỏ qua
+A.
+Công cụ Jmeter và công cụ LoadRunner hệ thống.
+B.
+Công cụ MSTest V2 và công cụ xUnit.
+Đáp án đúng
+C.
+Tiện ích Selenium IDE và tiện ích Selenium RC.
+D.
+Phần mềm Fiddler và phần mềm Telerik quản trị.
+42
+Khi add tool NUnit vào Visual Studio 2013 (trang 31), đường dẫn Command tiêu chuẩn là gì?
+
+— Bỏ qua
+A.
+C:\Program Files (x86)\Selenium\bin\selenium.exe
+B.
+C:\Program Files (x86)\NUnit 2.7.1\bin\nunit.exe
+Đáp án đúng
+C.
+S(ProjectDir)/S(ProjectFileName)/nunit.exe
+D.
+C:\Telerik\Fiddler\bin\fiddler.exe
+43
+Khái niệm "Performance test" được định nghĩa là gì ở trang 32?
+
+— Bỏ qua
+A.
+Kiểm tra hiệu năng hệ thống có đáp ứng và ổn định với yêu cầu độ tải cao.
+Đáp án đúng
+B.
+Quy trình tự động quét tìm các đoạn mã nguồn chứa lỗi chia cho số không.
+C.
+Phương pháp kiểm thử hộp đen dựa hoàn toàn trên tài liệu đặc tả yêu cầu.
+D.
+Thao tác ghi và phát lại hành vi tương tác đồ họa của người dùng trên web.
+44
+Công cụ Apache JMeter mang lại lợi ích gì cho quá trình kiểm thử phần mềm ở trang 32?
+
+— Bỏ qua
+A.
+Tự động dịch mã kịch bản từ ngôn ngữ Java sang ngôn ngữ C# trên hệ thống.
+B.
+Đo độ tải và hiệu năng đối tượng, phát hiện số người tối đa cùng lúc vào Web, phân tích đồ thị.
+Đáp án đúng
+C.
+Khởi tạo các đối tượng giả lập Stub phục vụ cho giai đoạn kiểm thử đơn vị.
+D.
+Theo dõi và bắt chính xác các gói tin giao tiếp thông qua giao thức bảo mật.
+45
+Sơ đồ hoạt động của Apache JMeter ở trang 33 mô tả cơ chế vận hành như thế nào?
+
+— Bỏ qua
+A.
+Sử dụng một trình duyệt duy nhất để gửi các yêu cầu tuần tự tới máy chủ lưu trữ.
+B.
+Tạo bản sao của các sampler và chạy chúng trong các luồng tách biệt (separate thread).
+Đáp án đúng
+C.
+Tự động chặn toàn bộ các phản hồi HTTP response từ phía ứng dụng đang test.
+D.
+Phân phối các ca kiểm thử đơn vị tới nhiều máy tính khác nhau trong phòng máy.
+46
+Ba thông số cấu hình cốt lõi của thành phần "Thread Group" trong JMeter ở trang 35 là gì?
+
+— Bỏ qua
+A.
+Number of Thread (số user), Loop (số lần test), Ramp-up Period (thời gian trì hoãn giữa các user).
+Đáp án đúng
+B.
+HTTP Request Default, HTTP Request, Config Element của hệ thống phần mềm.
+C.
+Graph Results, Start, Listener hiển thị dữ liệu kết quả kiểm thử dạng đồ thị.
+D.
+Throughput, Deviation, Average đo lường mức độ ổn định của máy chủ mạng.
+47
+Với cấu hình user = 100 và Ramp-up Period = 100, thời gian trì hoãn giữa các user là bao nhiêu ở trang 35?
+
+— Bỏ qua
+A.
+Thời gian trì hoãn giữa các user được tính toán là chính xác 100 giây.
+B.
+Thời gian trì hoãn giữa các user được tính toán là chính xác 10 giây.
+C.
+Thời gian trì hoãn giữa các user là 100 giây / 100 user = 01 giây.
+Đáp án đúng
+D.
+Thời gian trì hoãn giữa các user được mặc định bằng số không hoàn toàn.
+48
+Đường dẫn lệnh để bổ sung thành phần "HTTP Request" vào kịch bản JMeter là gì ở trang 36?
+
+— Bỏ qua
+A.
+Add --> Config Element --> HTTP Request Defaults
+B.
+Add --> Sampler --> HTTP Request
+Đáp án đúng
+C.
+Add --> Listener --> Graph Results
+D.
+File --> Options --> Tools --> HTTP Request
+49
+Chỉ số "Throughput" trong bảng đánh giá kết quả của JMeter thể hiện đại lượng nào ở trang 38?
+
+— Bỏ qua
+A.
+Tỷ lệ thông lượng biểu thị yêu cầu mỗi phút mà máy chủ xử lý, càng cao càng tốt.
+Đáp án đúng
+B.
+Độ lệch chuẩn hiện tại của các mẫu dữ liệu được gửi đi, càng cao càng tốt.
+C.
+Tổng số lượng mẫu dữ liệu tối đa đã được truyền gửi thành công qua mạng.
+D.
+Mức giá trị trung bình cộng của tất cả các phản hồi HTTP response thu được.
+50
+Mục đích và công cụ chính của quy trình "Web API Test" được xác định thế nào ở trang 39?
+
+— Bỏ qua
+A.
+Đo lường hiệu năng chịu tải của các trang tài nguyên tĩnh dùng công cụ JMeter.
+B.
+Kiểm tra cấu trúc logic bên trong các hàm tính toán dùng framework NUnit.
+C.
+Kiểm tra hệ thống giao tiếp đúng như mong đợi (RESTful API), dùng công cụ Fiddler – Telerik.
+Đáp án đúng
+D.
+Ghi và phát lại kịch bản đăng nhập hệ thống tự động dùng tiện ích Selenium IDE.

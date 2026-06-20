@@ -1,0 +1,650 @@
+1
+Đặc điểm cơ bản nhất của phương pháp kiểm thử hộp đen là gì?
+
+✓ Đúng
+A.
+Tập trung vào việc kiểm tra cấu trúc mã nguồn và các thuật toán phức tạp.
+B.
+Yêu cầu kỹ sư phải am hiểu tường tận về các ngôn ngữ lập trình hệ thống.
+C.
+Chỉ thực hiện kiểm tra các biến toàn cục và các hằng số trong mã nguồn.
+D.
+Test dựa trên đầu vào và đầu ra mà không quan tâm đến code bên trong.
+Đáp án đúng
+2
+Kỹ sư kiểm thử hộp đen cần có kiến thức nào sau đây để thực hiện công việc?
+
+✓ Đúng
+A.
+Hiểu rõ các thuật toán sắp xếp và tìm kiếm được sử dụng trong chương trình.
+B.
+Hiểu rõ các đặc tả sản phẩm và yêu cầu từ phía người sử dụng hệ thống.
+Đáp án đúng
+C.
+Có khả năng đọc hiểu và chỉnh sửa trực tiếp các dòng mã lệnh của dự án.
+D.
+Thành thạo việc cấu hình các máy chủ và quản trị các hệ cơ sở dữ liệu.
+3
+Kiểm thử hộp đen thường được dùng để thiết kế các ca kiểm thử dựa trên yếu tố nào?
+
+✓ Đúng
+A.
+Dựa trên các sơ đồ cấu trúc luồng dữ liệu nội bộ của các hàm chức năng.
+B.
+Dựa trên các kết quả đo lường độ phủ của mã nguồn sau khi lập trình xong.
+C.
+Dựa trên việc phân tích các bản đặc tả sản phẩm và yêu cầu của khách hàng.
+Đáp án đúng
+D.
+Dựa trên danh sách các thư viện và các framework được tích hợp vào dự án.
+4
+Phương pháp kiểm thử hộp đen có thể áp dụng tại các mức độ kiểm thử nào?
+
+✓ Đúng
+A.
+Chỉ áp dụng cho kiểm thử hệ thống và kiểm thử chấp nhận người dùng cuối.
+B.
+Chỉ dùng cho kiểm thử đơn vị và kiểm thử thành phần của lập trình viên.
+C.
+Chỉ áp dụng khi phần mềm đã hoàn thiện và được cài đặt trên môi trường thực.
+D.
+Có thể áp dụng được tại tất cả các mức của quy trình kiểm thử phần mềm.
+Đáp án đúng
+5
+Tại mức kiểm thử đơn vị và thành phần, kiểm thử hộp đen dựa trên cơ sở nào?
+
+✓ Đúng
+A.
+Dựa trên các bản thiết kế chi tiết hoặc các đặc tả yêu cầu người dùng.
+Đáp án đúng
+B.
+Dựa trên các kỳ vọng về hiệu năng và bảo mật của các chuyên gia mạng.
+C.
+Dựa trên các lỗi cú pháp và lỗi logic thường gặp trong quá trình code.
+D.
+Dựa trên các báo cáo về sự tương tác giữa các hệ điều hành khác nhau.
+6
+Tại mức kiểm thử hệ thống, kiểm thử hộp đen tập trung vào điều gì?
+
+— Bỏ qua
+A.
+Kiểm tra xem các module có được kết nối đúng thứ tự phân cấp hay không.
+B.
+Kiểm tra sự tương thích của mã nguồn với các trình biên dịch đời cũ nhất.
+C.
+Kiểm tra xem các biến có được giải phóng bộ nhớ đúng thời điểm hay chưa.
+D.
+Dựa trên các yêu cầu và kỳ vọng của người dùng về hoạt động của hệ thống.
+Đáp án đúng
+7
+Kỹ thuật "Phân chia lớp tương đương" trong kiểm thử hộp đen là gì?
+
+— Bỏ qua
+A.
+Chia chương trình thành các đoạn code có độ dài tương đương nhau để test.
+B.
+Chia danh sách các lỗi thành các nhóm có mức độ nghiêm trọng như nhau.
+C.
+Phân chia miền các giá trị đầu vào hoặc đầu ra thành các nhóm tính chất.
+Đáp án đúng
+D.
+Phân chia các kiểm thử viên thành các tổ có năng lực chuyên môn ngang nhau.
+8
+Nguyên tắc cốt lõi của các phần tử trong cùng một lớp tương đương là gì?
+
+— Bỏ qua
+A.
+Phải có cùng độ dài ký tự khi nhập vào các ô dữ liệu trên giao diện.
+B.
+Phải được xử lý bởi cùng một hàm tính toán duy nhất trong mã nguồn.
+C.
+Phải có cùng một số tính chất nào đó và hoạt động đúng/sai giống nhau.
+Đáp án đúng
+D.
+Phải được lưu trữ trong cùng một bảng của cơ sở dữ liệu hệ thống phần mềm.
+9
+Trong bài toán nhập điểm từ 0 đến 10, lớp điểm nào sau đây là hợp lệ?
+
+— Bỏ qua
+A.
+Các giá trị điểm nằm trong khoảng từ nhỏ hơn 0 đến lớn hơn 10.
+B.
+Các giá trị điểm là số thực nằm trong miền từ 0 đến 10.
+Đáp án đúng
+C.
+Các giá trị bao gồm các ký tự chữ cái hoặc để trống ô nhập liệu.
+D.
+Các giá trị điểm là các số nguyên âm hoặc các ký hiệu đặc biệt.
+10
+Vì sao phương pháp kiểm thử hộp đen giúp giảm đáng kể lượng Test case?
+
+— Bỏ qua
+A.
+Vì phương pháp này giới hạn một tập con các trường hợp có khả năng lỗi cao.
+Đáp án đúng
+B.
+Vì phương pháp này loại bỏ hoàn toàn các yêu cầu từ phía khách hàng sử dụng.
+C.
+Vì phương pháp này cho phép kiểm thử viên bỏ qua các bước lập kế hoạch test.
+D.
+Vì phương pháp này chỉ yêu cầu test các giá trị nhỏ nhất của hệ thống máy.
+11
+Mục tiêu của việc lựa chọn tập con các trường hợp đầu vào là gì?
+
+— Bỏ qua
+A.
+Để chứng minh rằng chương trình hoàn toàn không có bất kỳ lỗi nào tồn tại.
+B.
+Để giảm thiểu thời gian đọc tài liệu đặc tả của các kỹ sư kiểm thử phần mềm.
+C.
+Để có xác suất cao nhất phát hiện hầu hết các lỗi trong chương trình thực tế.
+Đáp án đúng
+D.
+Để đảm bảo rằng tất cả các dòng mã nguồn đều được thực thi ít nhất một lần.
+12
+Theo nguyên tắc chọn lớp tương đương, cần chọn ít nhất các loại lớp nào?
+
+— Bỏ qua
+A.
+Một lớp các giá trị trung bình và một lớp các giá trị cực đại của hệ thống.
+B.
+Lớp giá trị lớn hơn, lớp giá trị nhỏ hơn và lớp các giá trị hợp lệ.
+Đáp án đúng
+C.
+Lớp giá trị số nguyên, lớp giá trị số thực và lớp các ký tự chữ cái.
+D.
+Lớp giá trị âm, lớp giá trị dương và lớp các giá trị bằng không hoàn toàn.
+13
+Trong thiết kế kiểm thử, ký hiệu "VC" (Valid Class) đại diện cho điều gì?
+
+— Bỏ qua
+A.
+Đại diện cho một lớp các giá trị đầu vào được coi là hợp lệ.
+Đáp án đúng
+B.
+Đại diện cho một lớp các giá trị đầu vào bị coi là không hợp lệ.
+C.
+Đại diện cho các giá trị nằm tại biên hợp lệ của một miền dữ liệu.
+D.
+Đại diện cho các giá trị nằm tại biên không hợp lệ của miền dữ liệu.
+14
+Ký hiệu "IC" (Invalid Class) trong phân lớp tương đương có nghĩa là gì?
+
+— Bỏ qua
+A.
+Các giá trị biên không thỏa mãn điều kiện logic của chương trình phần mềm.
+B.
+Các giá trị biên thỏa mãn chính xác các yêu cầu của tài liệu đặc tả dự án.
+C.
+Lớp các giá trị hợp lệ được sử dụng để kiểm tra chức năng chính hệ thống.
+D.
+Lớp các giá trị không hợp lệ dùng để kiểm tra khả năng xử lý lỗi của máy.
+Đáp án đúng
+15
+Trong bảng thiết kế kiểm thử, cột "BT" dùng để chỉ ra điều gì?
+
+— Bỏ qua
+A.
+Chỉ ra tổng số lượng các ca kiểm thử cần thực hiện cho một chức năng.
+B.
+Chỉ ra mã đặc tả liên hệ trực tiếp với ca kiểm thử đang được xem xét.
+C.
+Chỉ ra giá trị biên có thuộc về lớp tương đương đang xét hay không.
+Đáp án đúng
+D.
+Chỉ ra kiểu miền dữ liệu được dùng để phân chia các lớp tương đương.
+16
+Giá trị biên trong kiểm thử hộp đen được định nghĩa như thế nào?
+
+— Bỏ qua
+A.
+Là giá trị nằm ở chính giữa của một lớp tương đương bất kỳ trong hệ thống.
+B.
+Là giá trị nằm tại biên của một lớp tương đương được xác định trước đó.
+Đáp án đúng
+C.
+Là giá trị lớn nhất có thể nhập vào hệ thống mà không gây ra lỗi sập nguồn.
+D.
+Là giá trị nhỏ nhất mà máy tính có thể xử lý được trong một đơn vị thời gian.
+17
+Nếu không có giá trị biên cụ thể, kiểm thử viên nên lấy các giá trị nào?
+
+— Bỏ qua
+A.
+Lấy các giá trị ngẫu nhiên nằm xa vùng biên để tăng độ phủ của dữ liệu.
+B.
+Lấy các giá trị mặc định được thiết lập sẵn trong các bảng cơ sở dữ liệu.
+C.
+Lấy các giá trị nằm xung quanh điểm nút biên đó để thực hiện kiểm thử.
+Đáp án đúng
+D.
+Lấy các giá trị trung bình cộng của tất cả các lớp tương đương hợp lệ.
+18
+Với điều kiện 0 <= dtb < 4, các giá trị biên nào thường được chọn để test?
+
+— Bỏ qua
+A.
+Các giá trị như -1, 0, 5 được chọn để kiểm tra tính đúng đắn của logic.
+B.
+Các giá trị như 1, 2, 3 được chọn để kiểm tra các trường hợp thông thường.
+C.
+Các giá trị như -100, 100, 200 được chọn để kiểm tra độ bền của hệ thống.
+D.
+Các giá trị như 3.99, 4, 4.1 được chọn để kiểm tra tại các điểm nút biên.
+Đáp án đúng
+19
+Kỹ thuật phân tích giá trị biên tập trung vào điều gì thay vì test toàn bộ?
+
+— Bỏ qua
+A.
+Tập trung vào các giá trị tại cạnh của các lớp tương đương đầu vào/đầu ra.
+Đáp án đúng
+B.
+Tập trung vào việc kiểm tra các vòng lặp vô hạn trong cấu trúc mã nguồn.
+C.
+Tập trung vào việc đo lường thời gian phản hồi của máy chủ khi có tải cao.
+D.
+Tập trung vào các giá trị nằm sâu bên trong miền hợp lệ của các biến số.
+20
+Để tăng khả năng phát hiện lỗi, thường lấy bao nhiêu giá trị tại vùng biên?
+
+— Bỏ qua
+A.
+Thường lấy 2 giá trị bao gồm một giá trị cực đại và một giá trị cực tiểu.
+B.
+Thường lấy 3 giá trị bao gồm biên trái, biên phải và một giá trị ở giữa.
+C.
+Thường lấy 4 giá trị bao gồm hai biên hợp lệ và hai biên không hợp lệ.
+D.
+Thường lấy 5 giá trị gồm cực đại, cực tiểu, 2 cận biên và giá trị giữa.
+Đáp án đúng
+21
+Với điều kiện a <= x <= b, danh sách 5 giá trị biên tiêu chuẩn là gì?
+
+— Bỏ qua
+A.
+Các giá trị x = a-2; x = a-1; x = (a+b)/2; x = b+1; x = b+2.
+B.
+Các giá trị x = a-1; x = a; x = (a+b)/2; x = b; x = b+1.
+C.
+Các giá trị x = a; x = a+1; x = (a+b)/2; x = b; x = b-1.
+Đáp án đúng
+D.
+Các giá trị x = a+1; x = a+2; x = (a+b)/2; x = b-2; x = b-1.
+22
+Với n biến đầu vào, số lượng test case theo phân tích giá trị biên là bao nhiêu?
+
+— Bỏ qua
+A.
+Số lượng ca kiểm thử sẽ được tính theo công thức lũy thừa bậc n của 2.
+B.
+Số lượng ca kiểm thử sẽ được tính theo công thức lũy thừa bậc n của 4.
+C.
+Số lượng ca kiểm thử được tính theo công thức toán học là 1 + 4n.
+Đáp án đúng
+D.
+Số lượng ca kiểm thử được tính theo công thức toán học là 2n + 1.
+23
+Trong "Phân tích biên mạnh", cần bổ sung thêm các loại giá trị nào?
+
+— Bỏ qua
+A.
+Cần thêm các giá trị ngoài biên như Min- và Max+ cùng giá trị đặc biệt là 0.
+Đáp án đúng
+B.
+Cần thêm các giá trị rỗng và các chuỗi ký tự đặc biệt để kiểm tra lỗi nhập.
+C.
+Cần thêm các giá trị trung bình của tất cả các lớp không hợp lệ trong miền.
+D.
+Cần thêm các giá trị hằng số được định nghĩa trong các tập tin cấu hình.
+24
+Phân tích miền giá trị trong kiểm thử hộp đen có đặc điểm gì?
+
+— Bỏ qua
+A.
+Miền giá trị luôn luôn là một chiều và không phụ thuộc vào các biến khác.
+B.
+Miền giá trị có thể nhiều chiều và phụ thuộc vào sự kết hợp nhiều biến.
+Đáp án đúng
+C.
+Miền giá trị chỉ áp dụng cho các dữ liệu kiểu số thực và số nguyên dương.
+D.
+Miền giá trị được xác định dựa trên cấu trúc các câu lệnh rẽ nhánh trong code.
+25
+Phương pháp "Bảng quyết định" (Decision Table) dùng để làm gì?
+
+— Bỏ qua
+A.
+Dùng để liệt kê tất cả các tên biến và kiểu dữ liệu có trong chương trình.
+B.
+Dùng để mô tả các bước cài đặt phần mềm lên trên các hệ điều hành khác nhau.
+C.
+Mô tả các điều kiện logic và hành vi tương ứng của hệ thống khi kết hợp chúng.
+Đáp án đúng
+D.
+Mô tả cấu trúc các bảng và mối quan hệ giữa chúng trong cơ sở dữ liệu.
+26
+Bảng quyết định giúp chỉ ra điều gì dựa trên sự kết hợp các điều kiện?
+
+— Bỏ qua
+A.
+Chỉ ra các hành động của hệ thống tương ứng với mỗi quy tắc logic cụ thể.
+Đáp án đúng
+B.
+Chỉ ra các đoạn mã nguồn cần được tối ưu để giảm thời gian thực thi máy.
+C.
+Chỉ ra danh sách các kiểm thử viên chịu trách nhiệm cho mỗi module chức năng.
+D.
+Chỉ ra các thiết bị phần cứng cần thiết để chạy ứng dụng trong môi trường thực.
+27
+Bước đầu tiên khi thực hiện phương pháp Bảng quyết định là gì?
+
+— Bỏ qua
+A.
+Thiết kế các test case dựa trên các cột điều kiện đã được rút gọn tối đa.
+B.
+Thêm các cột trường hợp giá trị cho mỗi điều kiện logic được xác định.
+C.
+Giảm số lượng các cột điều kiện nếu có sự trùng lặp về hành động hệ thống.
+D.
+Phân tích các điều kiện và các hành động tương ứng của hệ thống phần mềm.
+Đáp án đúng
+28
+Với n điều kiện logic, bảng quyết định ban đầu sẽ có bao nhiêu trường hợp?
+
+— Bỏ qua
+A.
+Sẽ có n bình phương trường hợp được liệt kê trong các cột của bảng.
+B.
+Sẽ có n + 2 trường hợp được liệt kê trong các cột của bảng quyết định.
+C.
+Sẽ có 2 lũy thừa n trường hợp được liệt kê trong các cột của bảng.
+Đáp án đúng
+D.
+Sẽ có 2 nhân n trường hợp được liệt kê trong các cột của bảng quyết định.
+29
+Trong ví dụ giảm giá, điều kiện nào được dùng để xác định hành động?
+
+— Bỏ qua
+A.
+Người mua là thành viên và giá trị mua hàng nhỏ hơn hoặc bằng 100 Euro.
+Đáp án đúng
+B.
+Người mua có sử dụng thẻ tín dụng và thời gian mua hàng vào buổi sáng.
+C.
+Người mua đã đăng ký tài khoản và có địa chỉ nhận hàng tại vùng nội thành.
+D.
+Người mua là khách hàng mới và có sử dụng mã khuyến mãi của cửa hàng.
+30
+Kết quả "A discount of 5% is calculated" xảy ra khi nào trong bảng quyết định?
+
+— Bỏ qua
+A.
+Khi người mua không phải là thành viên và giá trị mua hàng nhỏ hơn 100 Euro.
+B.
+Khi người mua là thành viên và giá trị mua hàng lớn hơn mức 100 Euro.
+C.
+Khi người mua là thành viên và giá trị mua hàng nhỏ hơn hoặc bằng 100 Euro.
+Đáp án đúng
+D.
+Khi người mua không phải thành viên và giá trị mua hàng lớn hơn 100 Euro.
+31
+Khi người mua không phải thành viên (F) và giá trị <= 100 (T), hành động là gì?
+
+— Bỏ qua
+A.
+Hệ thống thực hiện tính toán mức giảm giá 5% và ghi trực tiếp vào hóa đơn.
+B.
+Hệ thống thực hiện tính toán mức giảm giá 10% và ghi trực tiếp vào hóa đơn.
+C.
+Hệ thống không thực hiện giảm giá và in dòng chữ yêu cầu đăng ký mới.
+D.
+Không tính giảm giá và ghi thông báo "membership gives discount" vào hóa đơn.
+Đáp án đúng
+32
+Phương pháp "Sơ đồ trạng thái" (State Transition) mô tả hệ thống như thế nào?
+
+— Bỏ qua
+A.
+Mô tả hệ thống gồm một số hữu hạn các trạng thái và các phép chuyển đổi.
+Đáp án đúng
+B.
+Mô tả hệ thống gồm một danh sách các hàm chức năng và các tham số truyền vào.
+C.
+Mô tả hệ thống gồm một tập hợp các bảng dữ liệu và các truy vấn SQL phức tạp.
+D.
+Mô tả hệ thống gồm các linh kiện phần cứng và các cổng kết nối vật lý.
+33
+Thành phần nào sau đây thuộc về một "Phép chuyển" trong sơ đồ trạng thái?
+
+— Bỏ qua
+A.
+Danh sách các kiểm thử viên và thời gian dự kiến hoàn thành một ca test.
+B.
+Tên của chương trình và các thư viện liên kết động được nạp vào bộ nhớ.
+C.
+Trạng thái nguồn, trạng thái đích, sự kiện đầu vào và hành vi hệ thống.
+Đáp án đúng
+D.
+Cấu trúc các vòng lặp và các câu lệnh điều kiện bên trong mã nguồn hàm.
+34
+Trong sơ đồ trạng thái trang 22, "11" và "12" đại diện cho điều gì?
+
+— Bỏ qua
+A.
+Đại diện cho các sự kiện đầu vào là hành động bấm nút A hoặc nút B.
+Đáp án đúng
+B.
+Đại diện cho các kết quả đầu ra là trạng thái đèn sáng hoặc đèn tắt.
+C.
+Đại diện cho các mã định danh duy nhất của các trạng thái trong sơ đồ.
+D.
+Đại diện cho số lượng các phép chuyển đổi có thể xảy ra từ trạng thái 1.
+35
+Kết quả đầu ra "O2 = Light on" trong sơ đồ trạng thái xảy ra khi nào?
+
+— Bỏ qua
+A.
+Khi hệ thống đang ở trạng thái 2 và nhận được sự kiện đầu vào là 11.
+B.
+Khi hệ thống đang ở trạng thái 3 và nhận được sự kiện đầu vào là 12.
+C.
+Khi hệ thống đang ở trạng thái 1 và nhận được sự kiện đầu vào là 11.
+D.
+Khi hệ thống đang ở trạng thái 1 và nhận được sự kiện đầu vào là 12.
+Đáp án đúng
+36
+Tại sao kiểm thử hộp đen không yêu cầu kiến thức về mã hoặc thuật toán?
+
+— Bỏ qua
+A.
+Vì nó chỉ tập trung vào việc kiểm tra giao diện đồ họa của người dùng.
+B.
+Vì nó chỉ quan tâm đến phản ứng đầu ra dựa trên dữ liệu đầu vào cung cấp.
+Đáp án đúng
+C.
+Vì nó sử dụng các công cụ tự động để tự viết lại mã nguồn cho chương trình.
+D.
+Vì nó chỉ được thực hiện bởi các khách hàng không am hiểu về công nghệ.
+37
+Việc phân chia lớp tương đương áp dụng cho những miền giá trị nào?
+
+— Bỏ qua
+A.
+Chỉ áp dụng cho các miền giá trị đầu vào được nhập từ bàn phím máy tính.
+B.
+Chỉ áp dụng cho các miền giá trị đầu ra được hiển thị trên màn hình máy.
+C.
+Áp dụng cho cả miền các giá trị đầu vào và miền các giá trị đầu ra hệ thống.
+Đáp án đúng
+D.
+Chỉ áp dụng cho các miền giá trị được lưu trữ cố định trong tệp cấu hình.
+38
+Trong ví dụ ATM, điều kiện để rút được tiền thành công là gì?
+
+— Bỏ qua
+A.
+Số tiền trong tài khoản lớn hơn số tiền cần rút và thẻ thuộc loại hợp lệ.
+Đáp án đúng
+B.
+Người dùng nhập đúng mã PIN và thực hiện giao dịch tại cây ATM nội bộ.
+C.
+Số tiền cần rút phải là số chẵn và là bội số của mệnh giá nhỏ nhất hiện có.
+D.
+Tài khoản của người dùng phải được đăng ký dịch vụ rút tiền qua internet.
+39
+Kỹ thuật bảng quyết định mô tả điều gì của hệ thống phần mềm?
+
+— Bỏ qua
+A.
+Mô tả cấu trúc phân cấp của các thư mục chứa mã nguồn trong dự án.
+B.
+Mô tả lịch trình thực hiện các ca kiểm thử của mỗi thành viên trong đội.
+C.
+Mô tả các quy tắc hoặc quy định logic mà hệ thống phải tuân thủ nghiêm ngặt.
+Đáp án đúng
+D.
+Mô tả các lỗi tiềm ẩn có thể xảy ra khi phần cứng máy tính bị quá nhiệt.
+40
+Một phép chuyển trong sơ đồ trạng thái luôn kết thúc tại đâu?
+
+— Bỏ qua
+A.
+Luôn kết thúc tại trạng thái bắt đầu (Start state) để lặp lại chu kỳ.
+B.
+Luôn kết thúc bằng một thông báo lỗi nếu dữ liệu đầu vào không hợp lệ.
+C.
+Luôn kết thúc tại một trạng thái trung gian nằm giữa sơ đồ chuyển đổi.
+D.
+Luôn kết thúc tại một trạng thái đích (End state) xác định sau sự kiện.
+Đáp án đúng
+41
+Kiểm thử dựa vào thiết kế hoặc đặc tả người dùng áp dụng cho mức nào?
+
+— Bỏ qua
+A.
+Áp dụng cho mức kiểm thử đơn vị, kiểm thử thành phần và kiểm thử tích hợp.
+Đáp án đúng
+B.
+Chỉ áp dụng cho mức kiểm thử chấp nhận được thực hiện bởi khách hàng.
+C.
+Chỉ áp dụng cho mức kiểm thử hệ thống được thực hiện bởi đội tester.
+D.
+Áp dụng cho quá trình bảo trì phần mềm sau khi đã phát hành ra thị trường.
+42
+Đâu là một ví dụ về lớp tương đương KHÔNG hợp lệ cho bài toán nhập điểm?
+
+— Bỏ qua
+A.
+Người dùng nhập giá trị điểm là số thực nằm trong khoảng từ 0 đến 10.
+B.
+Người dùng nhập giá trị điểm bằng chính xác giá trị biên dưới là số 0.
+C.
+Người dùng nhập giá trị điểm bằng chính xác giá trị biên trên là số 10.
+D.
+Người dùng nhập giá trị điểm là ký tự chữ cái hoặc để trống ô nhập liệu.
+Đáp án đúng
+43
+Trong bảng thiết kế trang 12, tại sao "shipment price < 0" được ký hiệu là IC?
+
+— Bỏ qua
+A.
+Vì đây là một giá trị biên nằm ngay tại điểm nút của miền hợp lệ.
+B.
+Vì đây là một lớp các giá trị không hợp lệ theo logic của bài toán tính giá.
+Đáp án đúng
+C.
+Vì đây là một giá trị hợp lệ dùng để kiểm tra chức năng cộng tiền vận chuyển.
+D.
+Vì đây là một giả thuyết liên quan đến việc tính toán giá trị lớn nhất của phí.
+44
+Trong bảng ca kiểm thử trang 13, kết quả "rejection" (từ chối) có nghĩa là gì?
+
+— Bỏ qua
+A.
+Hệ thống xác định đầu vào không hợp lệ và từ chối xử lý hoặc báo lỗi.
+Đáp án đúng
+B.
+Hệ thống đã xử lý thành công và đang chờ người dùng xác nhận lại kết quả.
+C.
+Hệ thống bị treo hoàn toàn và yêu cầu kỹ sư kiểm thử phải khởi động lại.
+D.
+Hệ thống đã chấp nhận dữ liệu nhưng không thực hiện bất kỳ hành động nào.
+45
+Tại sao nói kiểm thử tất cả các đầu vào là không thể (impossible)?
+
+— Bỏ qua
+A.
+Vì các kiểm thử viên không có đủ thời gian để đọc hết các tài liệu hướng dẫn.
+B.
+Vì các công cụ kiểm thử tự động hiện nay chưa đủ mạnh để xử lý mọi dữ liệu.
+C.
+Vì số lượng các trường hợp đầu vào có thể là vô hạn hoặc cực kỳ lớn.
+Đáp án đúng
+D.
+Vì mã nguồn của chương trình thường xuyên thay đổi trong quá trình phát triển.
+46
+Phân tích giá trị biên (BVA) khác gì với phân chia lớp tương đương (EP)?
+
+— Bỏ qua
+A.
+BVA tập trung vào cấu trúc code còn EP tập trung vào các đặc tả người dùng.
+B.
+BVA tập trung vào các điểm cạnh của lớp còn EP tập trung vào toàn bộ lớp.
+Đáp án đúng
+C.
+BVA chỉ áp dụng cho kiểm thử hệ thống còn EP chỉ dùng cho kiểm thử đơn vị.
+D.
+BVA yêu cầu kiến thức lập trình còn EP thì hoàn toàn không cần kiến thức đó.
+47
+Trong sơ đồ trạng thái, "O1 = Bib" đại diện cho thành phần nào?
+
+— Bỏ qua
+A.
+Một trạng thái cụ thể mà hệ thống đang đứng tại một thời điểm xác định.
+B.
+Một sự kiện đầu vào được kích hoạt bởi người dùng khi bấm một nút nào đó.
+C.
+Một hành vi hoặc kết quả đầu ra của hệ thống sau khi có phép chuyển đổi.
+Đáp án đúng
+D.
+Một điều kiện logic cần phải thỏa mãn để hệ thống có thể chuyển trạng thái.
+48
+Bước "Xác định hành động tương ứng" trong bảng quyết định thực hiện khi nào?
+
+— Bỏ qua
+A.
+Sau khi đã thiết kế xong toàn bộ các test case dựa trên các cột quy tắc.
+B.
+Sau khi đã phân tích các điều kiện và thêm các cột trường hợp giá trị.
+Đáp án đúng
+C.
+Trước khi bắt đầu phân tích các điều kiện và hành động của hệ thống phần mềm.
+D.
+Ngay sau khi đã rút gọn tối đa số lượng các cột điều kiện trùng lặp hành động.
+49
+Ý nghĩa của ký hiệu "IB" (Invalid Boundary) là gì?
+
+— Bỏ qua
+A.
+Là một giá trị nằm ngay sát bên trong miền các giá trị đầu vào hợp lệ.
+B.
+Là một giá trị nằm ở chính giữa của một lớp tương đương không hợp lệ.
+C.
+Là một giá trị biên nằm ngay sát bên ngoài miền các giá trị hợp lệ.
+Đáp án đúng
+D.
+Là một giá trị hợp lệ dùng để kiểm tra giới hạn dưới của hệ thống phần mềm.
+50
+Theo tài liệu, kiểm thử hộp đen dựa trên yêu cầu và kỳ vọng áp dụng cho?
+
+— Bỏ qua
+A.
+Mức độ kiểm thử hệ thống hoặc kiểm thử chấp nhận sản phẩm hoàn chỉnh.
+Đáp án đúng
+B.
+Giai đoạn lập kế hoạch kiểm thử tổng thể cho toàn bộ dự án công nghệ.
+C.
+Quá trình gỡ lỗi (debug) được thực hiện bởi các lập trình viên chuyên nghiệp.
+D.
+Việc kiểm tra các liên kết dữ liệu giữa các hàm bên trong một module nhỏ.

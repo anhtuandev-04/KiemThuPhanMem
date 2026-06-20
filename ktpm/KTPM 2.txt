@@ -1,0 +1,651 @@
+1c, 2b, 3c, 4b, 5d, 6b, 7b, 8b, 9c, 10b
+11b, 12d, 13a, 14c, 15c, 16a, 17c, 18b, 19c, 20c
+21a, 22b, 23c, 24c, 25a, 26a, 27c, 28c, 29b, 30a
+31b, 32c, 33b, 34b, 35b, 36c, 37b, 38c, 39a, 40c
+41a, 42c, 43c, 44a, 45b, 46b, 47b, 48a, 49c, 50a
+1
+Theo tài liệu, vai trò cốt lõi của quy trình kiểm thử phần mềm là gì?
+
+✓ Đúng
+A.
+Để lập trình viên có thêm thời gian chỉnh sửa và tối ưu hóa mã nguồn.
+B.
+Để thay thế hoàn toàn vai trò của giám đốc quản lý dự án công nghệ.
+C.
+Cung cấp thông tin đảm bảo chất lượng, ra quyết định và phân công trách nhiệm trong qui trình.
+Đáp án đúng
+D.
+Tự động sửa chữa toàn bộ các lỗi cú pháp lệnh xuất hiện trong hệ thống.
+2
+Quy trình kiểm thử cơ bản được chia làm bao nhiêu giai đoạn chính ở trang 2?
+
+✓ Đúng
+A.
+Giai đoạn lập kế hoạch, giai đoạn viết code, giai đoạn bàn giao.
+B.
+Xác định mục tiêu, phân tích thiết kế, cài đặt thực hiện, thu thập báo cáo kết quả.
+Đáp án đúng
+C.
+Khảo sát nhu cầu, vẽ sơ đồ lớp, tạo cơ sở dữ liệu, kiểm thử tải.
+D.
+Kiểm thử đơn vị, kiểm thử tích hợp, kiểm thử Alpha, kiểm thử Beta.
+3
+Trong sơ đồ quy trình kiểm thử tổng quát, bước đầu tiên "Test planning" hướng tới hoạt động nào?
+
+✓ Đúng
+A.
+Thực thi trực tiếp các dòng mã lệnh kiểm thử trên môi trường giả lập.
+B.
+Báo cáo tiến độ hoàn thành các lỗi cho bên khách hàng nghiệm thu.
+C.
+Lập kế hoạch kiểm thử tổng thể cho toàn bộ các pha của dự án.
+Đáp án đúng
+D.
+Chia nhỏ hệ thống thành các module cấu trúc độc lập để lập trình.
+4
+Trong sơ đồ chu trình, hoạt động "correction of the test object" tương tác trực tiếp với pha nào?
+
+✓ Đúng
+A.
+Pha lập kế hoạch tổng thể cho dự án (Test planning).
+B.
+Pha cài đặt và thực hiện kiểm thử (Implementation and execution).
+Đáp án đúng
+C.
+Pha đánh giá tiêu chí kết thúc và báo cáo kết quả hệ thống.
+D.
+Pha kết thúc các hoạt động bàn giao sản phẩm phần mềm (Test closure).
+5
+Hoạt động "Monitoring and control" (Giám sát và kiểm soát) có phạm vi ảnh hưởng như thế nào?
+
+✓ Đúng
+A.
+Chỉ can thiệp vào giai đoạn phân tích thiết kế kịch bản thử nghiệm.
+B.
+Chỉ quản lý giai đoạn báo cáo tiến độ khi chuẩn bị phát hành.
+C.
+Chỉ tác động đến giai đoạn lập trình mã nguồn của nhà phát triển.
+D.
+Giám sát xuyên suốt từ pha lập kế hoạch đến khi kết thúc kiểm thử.
+Đáp án đúng
+6
+Theo sơ đồ "Vòng đời của kiểm nghiệm", sự xuất hiện của "Lỗi" ở giai đoạn "Mô tả yêu cầu" sẽ dẫn đến hậu quả gì trực tiếp ở pha sau?
+
+— Bỏ qua
+A.
+Gây ra sự hỏng hóc ứng dụng ngay trên máy chủ của người dùng.
+B.
+Gây ra sai sót trong quá trình thiết kế hệ thống phần mềm.
+Đáp án đúng
+C.
+Làm tăng dung lượng bộ nhớ lưu trữ của cơ sở dữ liệu quan hệ.
+D.
+Ép buộc kiểm thử viên phải viết lại toàn bộ cấu trúc Test Case.
+7
+Theo sơ đồ vòng đời kiểm nghiệm, sai sót trong pha "Thiết kế" sẽ truyền tới pha nào?
+
+— Bỏ qua
+A.
+Pha mô tả yêu cầu khách hàng.
+B.
+Pha lập trình mã nguồn.
+Đáp án đúng
+C.
+Pha giải pháp sửa lỗi hệ thống.
+D.
+Pha cô lập lỗi của tester.
+8
+Chu trình xử lý lỗi sau khi qua pha "Kiểm nghiệm" phát hiện ra "Hậu quả" sẽ đi theo thứ tự nào?
+
+— Bỏ qua
+A.
+Thiết kế --> Lập trình --> Sửa lỗi hệ thống.
+B.
+Phân loại lỗi --> Cô lập lỗi --> Giải pháp sửa lỗi.
+Đáp án đúng
+C.
+Mô tả yêu cầu --> Thiết kế --> Giải pháp sửa lỗi.
+D.
+Cô lập lỗi --> Giải pháp sửa lỗi --> Lập trình mã.
+9
+Vai trò nhân sự nào đứng đầu cấu trúc phân cấp sơ đồ tổ chức kiểm thử ở trang 5?
+
+— Bỏ qua
+A.
+Test Analyst.
+B.
+Test Leader.
+C.
+Test Manager.
+Đáp án đúng
+D.
+Test Architect.
+10
+Chức danh nhân sự "Test Analyst" nằm ở vị trí nào trong sơ đồ tổ chức ở trang 5?
+
+— Bỏ qua
+A.
+Đứng trên vị trí quản lý tổng thể của Test Manager.
+B.
+Đứng dưới Test Leader và đứng trên các Tester thực thi.
+Đáp án đúng
+C.
+Nằm cùng cấp bậc quản trị với vị trí Test Architect.
+D.
+Nằm ở tầng thấp nhất của sơ đồ phân cấp nhân sự kiểm thử.
+11
+Yếu tố nào sau đây được xác định là "Đầu vào" của quy trình kiểm thử phần mềm?
+
+— Bỏ qua
+A.
+Các tập tin log ghi nhận trạng thái kiểm thử (test logs).
+B.
+Chiến lược kiểm thử, kế hoạch dự án, kế hoạch chung và thông tin tiến trình.
+Đáp án đúng
+C.
+Thiết kế môi trường kiểm thử và các báo cáo tiến độ thực tế.
+D.
+Kế hoạch kiểm thử chi tiết áp dụng cho mức độ tiếp theo.
+12
+Thành phần nào KHÔNG thuộc danh mục "Đầu vào" của quy trình kiểm thử ở trang 6?
+
+— Bỏ qua
+A.
+Chiến lược kiểm thử của dự án.
+B.
+Kế hoạch dự án và kế hoạch chung.
+C.
+Thông tin tiến trình kiểm thử hiện tại.
+D.
+Các tập tin ghi nhận trạng thái kiểm thử.
+Đáp án đúng
+13
+Hoạt động nào thuộc nhóm các "Hoạt động" chính trong quy trình kiểm thử phần mềm ở trang 7?
+
+— Bỏ qua
+A.
+Đánh giá các tiêu chí hoàn thành kiểm thử và báo cáo kết quả.
+Đáp án đúng
+B.
+Ký hợp đồng kinh tế và nghiệm thu tài chính với nhà đầu tư.
+C.
+Lập trình giao diện người dùng và xây dựng cơ sở dữ liệu.
+D.
+Khảo sát thị trường tiêu dùng và định giá bán lẻ sản phẩm.
+14
+Đâu là sản phẩm "Đầu ra" tiêu chuẩn của quy trình kiểm thử phần mềm ở trang 8?
+
+— Bỏ qua
+A.
+Bản chiến lược kiểm thử ban đầu của toàn bộ doanh nghiệp.
+B.
+Tài liệu phân tích và đặc tả các yêu cầu của khách hàng.
+C.
+Đặc tả kiểm thử, thiết kế môi trường và các báo cáo tiến độ.
+Đáp án đúng
+D.
+Bản kế hoạch quản trị rủi ro nhân sự của giám đốc dự án.
+15
+Các giai đoạn kiểm thử phần mềm được sắp xếp theo trình tự tăng dần nào ở trang 9?
+
+— Bỏ qua
+A.
+SYSTEM TESTING --> INTEGRATION TESTING --> UNIT TESTING --> USER ACCEPTANCE TESTING.
+B.
+INTEGRATION TESTING --> UNIT TESTING --> SYSTEM TESTING --> USER ACCEPTANCE TESTING.
+C.
+UNIT TESTING --> INTEGRATION TESTING --> SYSTEM TESTING --> USER ACCEPTANCE TESTING.
+Đáp án đúng
+D.
+UNIT TESTING --> SYSTEM TESTING --> INTEGRATION TESTING --> USER ACCEPTANCE TESTING.
+16
+Cấp độ kiểm thử Unit Testing được định nghĩa là gì ở trang 10?
+
+— Bỏ qua
+A.
+Test ở mức cơ bản, test từng đơn vị, module nhỏ trong hệ thống do lập trình viên thực hiện.
+Đáp án đúng
+B.
+Test tổng thể phần mềm hoàn chỉnh dựa trên kịch bản của khách hàng.
+C.
+Test khả năng bảo mật thông tin và chống tấn công từ chối dịch vụ.
+D.
+Test sự giao tiếp dữ liệu giữa các phần mềm của các hãng khác nhau.
+17
+Mục tiêu chính của giai đoạn Kiểm thử đơn vị (Unit Testing) nhằm xác nhận điều gì ở trang 10?
+
+— Bỏ qua
+A.
+Phần mềm mang lại doanh thu cao nhất cho doanh nghiệp sản xuất.
+B.
+Giao diện ứng dụng làm hài lòng hoàn toàn mọi đối tượng khách hàng.
+C.
+Xác nhận rằng mỗi thành phần của phần mềm thực hiện đúng với thiết kế.
+Đáp án đúng
+D.
+Hệ thống có thể chạy ổn định khi không có kết nối mạng internet.
+18
+Ai là người chịu trách nhiệm thực thi chính trong giai đoạn Unit Testing ở trang 10?
+
+— Bỏ qua
+A.
+Kiểm thử viên độc lập (Tester).
+B.
+Lập trình viên phát triển (lập trình viên thực hiện).
+Đáp án đúng
+C.
+Khách hàng sử dụng cuối (End User).
+D.
+Giám đốc quản lý chất lượng (QA Manager).
+19
+Bản chất của giai đoạn Kiểm thử tích hợp (Integration Testing) là gì ở trang 11?
+
+— Bỏ qua
+A.
+Kiểm tra cấu trúc của từng dòng lệnh đơn lẻ trong một hàm toán học.
+B.
+Thử nghiệm phần mềm tại môi trường thực tế của đơn vị mua sản phẩm.
+C.
+Test ở mức tích hợp các hàm, các đơn vị hay các giao diện lại với nhau do tester thực hiện.
+Đáp án đúng
+D.
+Đánh giá tính pháp lý và bản quyền của các thư viện mã nguồn mở.
+20
+Mục tiêu tối thượng của Integration Testing hướng tới việc tìm lỗi trong quá trình nào ở trang 11?
+
+— Bỏ qua
+A.
+Quá trình thu thập và phân tích các yêu cầu nghiệp vụ của khách hàng.
+B.
+Quá trình biên dịch mã nguồn từ ngôn ngữ cấp cao sang ngôn ngữ máy.
+C.
+Tìm ra lỗi trong quá trình tích hợp các đơn vị, module lại với nhau.
+Đáp án đúng
+D.
+Quá trình sao lưu và phục hồi dữ liệu khi hệ thống gặp sự cố sập nguồn.
+21
+Cấp độ kiểm thử System Testing được thực hiện dựa trên nguyên tắc nào ở trang 12?
+
+— Bỏ qua
+A.
+Test ở mức hệ thống, tích hợp toàn bộ các hàm, module, các chức năng thành một phần mềm hoàn chỉnh.
+Đáp án đúng
+B.
+Chỉ kiểm tra các đoạn mã nguồn ngắn chứa thuật toán chia cho số không.
+C.
+Giao toàn bộ mã nguồn cho khách hàng tự cài đặt và chạy thử nghiệm.
+D.
+Cô lập từng chức năng riêng biệt để kiểm tra tính đúng đắn của giao diện.
+22
+Mục đích chính của Kiểm thử hệ thống (System Testing) là để đánh giá yếu tố nào ở trang 12?
+
+— Bỏ qua
+A.
+Đánh giá năng lực coding của đội ngũ lập trình viên trong dự án.
+B.
+Đánh giá hệ thống tuân thủ đúng với đặc tả yêu cầu.
+Đáp án đúng
+C.
+Đánh giá mức độ hao mòn phần cứng máy tính sau khi chạy ứng dụng.
+D.
+Đánh giá chiến lược marketing sản phẩm của bộ phận truyền thông.
+23
+Điểm khác biệt lớn nhất giữa Acceptance Testing và System Testing ở trang 13 là gì?
+
+— Bỏ qua
+A.
+Acceptance Testing sử dụng công cụ tự động còn System Testing làm bằng tay.
+B.
+Acceptance Testing test từng hàm nhỏ còn System Testing test toàn bộ dự án.
+C.
+Giống như system test nhưng được khách hàng thực hiện test để xem phần mềm đáp ứng đúng yêu cầu khách hàng chưa.
+Đáp án đúng
+D.
+Acceptance Testing chỉ làm trên môi trường giả lập của đơn vị sản xuất.
+24
+Mục tiêu cốt lõi của giai đoạn Kiểm thử chấp nhận (Acceptance Testing) là gì ở trang 13?
+
+— Bỏ qua
+A.
+Tìm ra nhiều lỗi lập trình nhất có thể để phạt tiền đội ngũ developer.
+B.
+Đo lường tốc độ xử lý của vi mạch điện tử khi chạy phần mềm ở cấu hình cao.
+C.
+Đánh giá hệ thống tuân thủ đúng với yêu cầu của khách hàng và có thể chấp nhận hay không chấp nhận để bàn giao sản phẩm.
+Đáp án đúng
+D.
+Thay đổi toàn bộ kiến trúc sơ đồ lớp ban đầu của dự án công nghệ.
+25
+Các loại kiểm thử nào thuộc danh mục của Kiểm thử chấp nhận (Acceptance Testing) ở trang 14? A. Unit Testing và Integration Testing. B. System Testing và Functional Testing.
+
+— Bỏ qua
+A.
+Alpha Testing và Beta Testing.
+Đáp án đúng
+B.
+White-box Testing và Black-box Testing.
+26
+Hoạt động kiểm thử Alpha Testing được định nghĩa như thế nào ở trang 15?
+
+— Bỏ qua
+A.
+Việc kiểm thử hoạt động chức năng thực tế hoặc giả lập do người dùng/khách hàng tiềm năng hoặc một nhóm test độc lập thực hiện tại nơi sản xuất.
+Đáp án đúng
+B.
+Kiểm thử tự động chạy trên máy chủ của khách hàng sau khi bàn giao xong.
+C.
+Kiểm thử cấu trúc mã nguồn nội bộ do chính lập trình viên trưởng thực hiện.
+D.
+Kiểm thử diện rộng bằng cách phát hành phần mềm công khai lên internet.
+27
+Nhận định nào sau đây ĐÚNG khi nói về vị trí của Alpha Testing trong quy trình ở trang 15?
+
+— Bỏ qua
+A.
+Alpha Testing được thực hiện đồng thời với quá trình viết Unit Test.
+B.
+Alpha Testing là bước kiểm thử cuối cùng sau khi đã chạy xong Beta Test.
+C.
+Kiểm thử chấp nhận nội bộ, trước khi phần mềm được tiến hành kiểm thử beta.
+Đáp án đúng
+D.
+Alpha Testing chỉ áp dụng cho các sản phẩm phần cứng, không áp dụng cho phần mềm.
+28
+Kiểm thử Beta Testing được thực hiện bởi đối tượng nào ở trang 16?
+
+— Bỏ qua
+A.
+Do lập trình viên thực hiện ngay tại văn phòng của công ty phần mềm.
+B.
+Do nhóm tester độc lập thực hiện trên hệ thống máy chủ giả lập nội bộ.
+C.
+Được thực hiện sau Alpha testing, do người dùng cuối/khách hàng test.
+Đáp án đúng
+D.
+Do các chuyên gia bảo mật quốc tế thực hiện trong phòng thí nghiệm kín.
+29
+Đặc điểm của phiên bản phần mềm được sử dụng trong Beta Testing là gì ở trang 16?
+
+— Bỏ qua
+A.
+Là bản mã nguồn thô chưa được biên dịch thành file cài đặt hoàn chỉnh.
+B.
+Các phiên bản phần mềm là các phiên bản beta, được phát hành tới một số lượng giới hạn người dùng bên ngoài nhóm sản xuất.
+Đáp án đúng
+C.
+Là bản thiết kế kiến trúc hệ thống trên giấy để khách hàng xem trước.
+D.
+Là phiên bản thương mại chính thức đã được bán rộng rãi trên thị trường.
+30
+Loại tài liệu nào được xác định là "Đầu vào" của cấp độ Kiểm thử đơn vị (Unit Testing) ở trang 17?
+
+— Bỏ qua
+A.
+Đặc tả chi tiết module hệ thống, Class Diagram, Object Diagram, Package Diagram.
+Đáp án đúng
+B.
+Bản tài liệu hướng dẫn sử dụng phần mềm dành cho người mua sản phẩm.
+C.
+Sơ đồ triển khai hạ tầng mạng diện rộng của doanh nghiệp (Deployment).
+D.
+Kịch bản phản hồi của hệ thống khi bị tấn công từ chối dịch vụ (Stress).
+31
+Tài liệu đầu vào của Kiểm thử tích hợp (Integration Testing) bao gồm sơ đồ nào ở trang 17?
+
+— Bỏ qua
+A.
+Use Case Diagram và sơ đồ cấu trúc tổ chức nhân sự của công ty.
+B.
+Đặc tả thiết kế, Activity Diagram, Collaboration, Sequence Diagram, State Diagram.
+Đáp án đúng
+C.
+Sơ đồ kiến trúc phòng máy chủ thực tế của đơn vị mua sản phẩm phần mềm.
+D.
+Bản vẽ giao diện đồ họa chi tiết của các màn hình chức năng hệ thống.
+32
+Loại tài liệu nào là "Đầu vào" của Kiểm thử hệ thống (System Testing) ở trang 17?
+
+— Bỏ qua
+A.
+Bản báo cáo kết quả kiểm tra độ phủ của mã nguồn từ lập trình viên.
+B.
+Các đoạn code chức năng đã được tối ưu hóa cấu trúc vòng lặp.
+C.
+Đặc tả yêu cầu, Use Case Diagram và Deployment Diagram.
+Đáp án đúng
+D.
+Bản mẫu hợp đồng nghiệm thu thanh lý dự án công nghệ thông tin.
+33
+Theo sơ đồ quy trình tài liệu ở trang 18, tài liệu "Kế hoạch Dự án" kết hợp với "Đặc tả yêu cầu" làm đầu vào cho bước nào?
+
+— Bỏ qua
+A.
+Đặc tả tình huống Kiểm thử.
+B.
+Lập Kế hoạch Kiểm thử.
+Đáp án đúng
+C.
+Thực hiện Kiểm thử hệ thống.
+D.
+Báo cáo kết quả Kiểm thừ.
+34
+Ai là người chịu trách nhiệm thực hiện hoạt động "Lập Kế hoạch Kiểm thử" ở trang 18?
+
+— Bỏ qua
+A.
+Lập trình viên mới tham gia dự án.
+B.
+Test Leader và Senior Tester.
+Đáp án đúng
+C.
+Khách hàng sử dụng cuối cùng.
+D.
+Nhân viên nhập liệu của phòng máy.
+35
+Sản phẩm đầu ra (Output) của bước "Lập Kế hoạch Kiểm thử" bao gồm file nào ở trang 18?
+
+— Bỏ qua
+A.
+File mã nguồn chương trình chính dạng .exe.
+B.
+Test Plan.doc và Checklist_TestPlan.doc.
+Đáp án đúng
+C.
+Test Cases Specification.doc hệ thống.
+D.
+Test Report.doc tổng hợp tiến độ lỗi.
+36
+Sản phẩm đầu ra của bước "Đặc tả tình huống Kiểm thử" là tài liệu nào ở trang 18?
+
+— Bỏ qua
+A.
+Tài liệu đặc tả yêu cầu phần mềm của khách hàng.
+B.
+Bản kế hoạch quản trị rủi ro nhân sự của Test Leader.
+C.
+Test Cases Specification.doc và Checklist/Review Test Specs.doc.
+Đáp án đúng
+D.
+Bản báo cáo nghiệm thu sản phẩm cuối cùng Test Report.doc.
+37
+Trong chu trình tài liệu ở trang 18, hoạt động "Thực hiện Kiểm thử" sẽ tiến hành cập nhật (update) sang bước nào?
+
+— Bỏ qua
+A.
+Bước lập kế hoạch kiểm thử tổng thể.
+B.
+Bước đặc tả tình huống Kiểm thử.
+Đáp án đúng
+C.
+Bước phân tích yêu cầu đặc tả ban đầu.
+D.
+Bước ký biên bản thanh lý hợp đồng bàn giao.
+38
+Sản phẩm kết quả cuối cùng thu được ở tầng đáy quy trình tài liệu kiểm thử ở trang 18 là gì?
+
+— Bỏ qua
+A.
+File thiết kế sơ đồ lớp hệ thống.
+B.
+File kịch bản sử dụng Use Case.
+C.
+Tài liệu Test Report.doc.
+Đáp án đúng
+D.
+Tài liệu Test Plan.doc dự án.
+39
+Tài liệu Kế hoạch kiểm thử (Test Plan) được định nghĩa là gì ở trang 19?
+
+— Bỏ qua
+A.
+Một tài liệu mô tả các mục tiêu, phạm vi, phương pháp tiếp cận, và tập trung vào nỗ lực kiểm thử phần mềm.
+Đáp án đúng
+B.
+Liệt kê toàn bộ các đoạn mã nguồn chứa lỗi thuật toán của lập trình viên.
+C.
+Hướng dẫn chi tiết cách cài đặt hệ điều hành và cấu hình máy chủ chạy mạng.
+D.
+Tập hợp các biên bản bàn giao và thanh lý tài chính của dự án công nghệ.
+40
+Ý nghĩa cốt lõi của việc chuẩn bị tài liệu Kế hoạch kiểm thử (Test Plan) là gì ở trang 19?
+
+— Bỏ qua
+A.
+Giúp giảm bớt số lượng nhân sự tester tham gia vào giai đoạn viết kịch bản.
+B.
+Để chứng minh với ban giám đốc rằng phần mềm hoàn toàn không có lỗi nào.
+C.
+Quá trình chuẩn bị test plan là một cách hữu hiệu để tính tới những nỗ lực cần thiết để xác nhận khả năng chấp nhận sản phẩm.
+Đáp án đúng
+D.
+Thay thế hoàn toàn cho các tài liệu thiết kế kiến trúc hệ thống ban đầu.
+41
+Thành phần nào sau đây nằm trong "Cấu trúc chung Test Plan" ở trang 21?
+
+— Bỏ qua
+A.
+Tên project, danh sách module cần test, ngày bắt đầu, kết thúc, danh sách các Testcase, nhân sự, tài nguyên sử dụng, kế hoạch thực hiện.
+Đáp án đúng
+B.
+Tiền lương chi tiết của từng lập trình viên và chi phí thuê văn phòng làm việc.
+C.
+Sơ đồ cấu trúc bo mạch điện tử của hệ thống máy chủ tổng công ty khách hàng.
+D.
+Toàn bộ nội dung mã nguồn của các hàm xử lý tính toán trong phần mềm chính.
+42
+Hoạt động nào thuộc danh mục các hoạt động trong lập kế hoạch kiểm thử ở trang 22?
+
+— Bỏ qua
+A.
+Chia nhỏ công việc kiểm thử vào các nhóm kiểm thử theo lĩnh vực.
+B.
+Viết các trường hợp kiểm thử cho từng module chức năng hệ thống.
+C.
+Xác định mục tiêu, cơ sở kiểm thử, cách tiếp cận, tiêu chí hoàn thành và sản phẩm cần bàn giao.
+Đáp án đúng
+D.
+Thiết kế giao diện biểu mẫu báo cáo tiến độ lỗi hàng tuần cho quản lý.
+43
+Mục đích chính của pha "Phân tích và thiết kế kiểm thử" là gì ở trang 23?
+
+— Bỏ qua
+A.
+Ký kết biên bản nghiệm thu kỹ thuật với đại diện của phía khách hàng mua sản phẩm.
+B.
+Xây dựng môi trường mạng internet tốc độ cao phục vụ cho máy chủ lưu trữ dữ liệu.
+C.
+Sản sinh ra các thiết kế với các điều kiện kiểm thử và các test case cùng với môi trường kiểm thử, mục tiêu kiểm thử, cách tiếp cận đã đề cập trong kế hoạch.
+Đáp án đúng
+D.
+Sửa đổi trực tiếp cấu trúc mã nguồn của các hàm tính toán bị văng lỗi hệ thống.
+44
+Đầu vào và Đầu ra của pha "Phân tích và thiết kế kiểm thử" được xác định như thế nào ở trang 23?
+
+— Bỏ qua
+A.
+Đầu vào là kế hoạch kiểm thử, Đầu ra là các thiết kế kiểm thử, thiết kế và đặc tả môi trường kiểm thử.
+Đáp án đúng
+B.
+Đầu vào là mã nguồn chương trình, Đầu ra là ứng dụng chạy ổn định trên thực tế.
+C.
+Đầu vào là tài liệu đặc tả yêu cầu, Đầu ra là bản hợp đồng nghiệm thu thanh lý dự án.
+D.
+Đầu vào là danh sách nhân sự tham gia, Đầu ra là bảng chấm công thực tế hàng tháng.
+45
+Hoạt động nào diễn ra trong pha Phân tích và thiết kế kiểm thử ở trang 24?
+
+— Bỏ qua
+A.
+Xác định mục tiêu kiểm thử và cơ sở kiểm thử của dự án phần mềm.
+B.
+Chia nhỏ công việc kiểm thử vào các nhóm kiểm thử, xác định điều kiện kiểm thử và viết các trường hợp kiểm thử.
+Đáp án đúng
+C.
+Đánh giá các tiêu chí hoàn thành kiểm thử và viết báo cáo kết thúc.
+D.
+Đo lường tiền lương và chi phí phần cứng máy tính phục vụ dự án.
+46
+Yếu tố nào cần được đo lường khi lập kế hoạch và kiểm soát phân tích thiết kế kiểm thử ở trang 24?
+
+— Bỏ qua
+A.
+Số lượng máy tính xách tay bị hỏng trong quá trình vận hành hệ thống phần mềm.
+B.
+Số điều kiện kiểm thử, các phần tử cần bao trùm, số lỗi phát hiện, thời gian phân tích thiết kế.
+Đáp án đúng
+C.
+Tổng số tiền phạt vi phạm tiến độ của đội ngũ kỹ sư phát triển phần mềm.
+D.
+Độ dài của tên các ca kiểm thử hiển thị trên giao diện của phần mềm NUnit GUI.
+47
+Một Ca kiểm thử (Test Case) tiêu chuẩn được định nghĩa là gì ở trang 25?
+
+— Bỏ qua
+A.
+Là một chương trình chạy độc lập để tự động dò tìm các lỗ hổng an ninh mạng.
+B.
+Mô tả một dữ liệu đầu vào (input), hành động (action) và một kết quả mong đợi (expected response), để xác định một chức năng của ứng dụng phần mềm hoạt động đúng hay không.
+Đáp án đúng
+C.
+Là tài liệu hướng dẫn người dùng cách khắc phục sự cố khi máy tính bị ngắt điện.
+D.
+Bản tổng hợp danh sách các lập trình viên xuất sắc nhất của dự án công nghệ thông tin.
+48
+Các phần đặc thù có thể xuất hiện trong một Test Case bao gồm những gì ở trang 25?
+
+— Bỏ qua
+A.
+Mã, tên test case, mục tiêu test, các điều kiện test, các yêu cầu data input, các bước thực hiện và các kết quả mong đợi.
+Đáp án đúng
+B.
+Địa chỉ IP của máy chủ, mật khẩu quản trị và sơ đồ hệ thống điện dự phòng.
+C.
+Chữ ký của giám đốc doanh nghiệp phần mềm và dấu mộc đỏ chứng nhận chất lượng.
+D.
+Số dòng mã nguồn tối đa của chức năng ứng dụng cần thực hiện quy trình kiểm tra.
+49
+Trong bảng mẫu Test Case đăng nhập hệ thống ở trang 26, nếu Username và Password rỗng (empty), kết quả mong đợi thu được là gì?
+
+— Bỏ qua
+A.
+Hệ thống tự động chuyển sang giao diện quản trị chính của phần mềm.
+B.
+Ứng dụng lập tức bị treo và văng ra lỗi ngoại lệ ArgumentException.
+C.
+Message displays 'Username and Password are required'.
+Đáp án đúng
+D.
+Màn hình máy tính hiển thị chấm tròn màu đỏ báo hiệu ca test bị thất bại.
+50
+Thành phần nào xuất hiện trong bảng "Mẫu Test Procedure" ở trang 27?
+
+— Bỏ qua
+A.
+Purpose, Traces, Prerequisites, Expected duration, Execution information, Input Case, Expected result, Actual result.
+Đáp án đúng
+B.
+Bảng báo giá chi tiết các thiết bị phần cứng máy tính cần mua sắm thêm.
+C.
+Danh sách số điện thoại liên lạc của toàn bộ khách hàng tham gia test thử nghiệm.
+D.
+Đoạn mã script tự động dùng để xóa sạch dữ liệu cũ trong ổ đĩa cứng của máy chủ.

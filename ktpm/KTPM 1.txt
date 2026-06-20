@@ -1,0 +1,647 @@
+1d, 2a, 3c, 4c, 5b, 6b, 7d, 8b, 9c, 10d
+11a, 12c, 13c, 14d, 15a, 16c, 17b, 18b, 19d, 20d
+21d, 22b, 23b, 24c, 25a, 26c, 27d, 28d, 29c, 30b
+31b, 32a, 33c, 34b, 35a, 36c, 37c, 38c, 39c, 40a
+41c, 42c, 43b, 44d, 45d, 46a, 47c, 48c, 49d, 50a
+1
+Theo định nghĩa của Myers, mục đích cốt lõi của quá trình kiểm thử phần mềm là gì?
+A.
+Để chứng minh chương trình không có bất kỳ lỗi nào.
+B.
+Để nâng cao tốc độ xử lý dữ liệu của mã nguồn.
+C.
+Để viết lại toàn bộ tài liệu đặc tả của dự án.
+D.
+Để thực thi chương trình với mục đích tìm ra lỗi.
+Đáp án đúng
+2
+Hoạt động kiểm thử phần mềm giúp đảm bảo sản phẩm đáp ứng chính xác yếu tố nào?
+A.
+Các yêu cầu của sản phẩm và yêu cầu của khách hàng.
+Đáp án đúng
+B.
+Xu hướng công nghệ mới nhất của thị trường hiện tại.
+C.
+Cấu trúc phần cứng tối thiểu của máy tính người dùng.
+D.
+Các tiêu chuẩn bảo mật tuyệt đối của tổ chức quốc tế.
+3
+Trong các khái niệm về lỗi phần mềm, "Sai sót" (Error hoặc Mistake) được hiểu là gì?
+A.
+Sự biểu hiện không chính xác ra bên ngoài của phần mềm.
+B.
+Một khiếm khuyết tĩnh tồn tại bên trong cấu trúc mã nguồn.
+C.
+Sơ xuất do con người mắc phải trong quá trình lập trình.
+Đáp án đúng
+D.
+Sự không tương thích giữa phần mềm và hệ điều hành máy.
+4
+Khái niệm "Lỗi" (Fault hoặc Defect) được định nghĩa là gì trong tài liệu?
+A.
+Sự hỏng hóc hệ thống được thể hiện rõ ra bên ngoài.
+B.
+Sơ xuất mang tính nhất thời của người viết tài liệu đặc tả.
+C.
+Một lỗi tĩnh xuất hiện trong quá trình phát triển phần mềm.
+Đáp án đúng
+D.
+Sự từ chối phản hồi của ứng dụng khi người dùng thao tác.
+5
+Khái niệm "Hỏng hóc" (Failure) trong kiểm thử phần mềm được hiểu như thế nào?
+
+✓ Đúng
+A.
+Sai sót của lập trình viên khi khai báo sai tên biến.
+B.
+Sự lỗi phần mềm được thể hiện trực tiếp ra bên ngoài.
+Đáp án đúng
+C.
+Sự thiếu sót thông tin trong bản tài liệu phân tích hệ thống.
+D.
+Một khiếm khuyết tĩnh nằm ẩn sâu trong cấu trúc cơ sở dữ liệu.
+6
+Dựa trên biểu đồ thống kê nguyên nhân gây lỗi, giai đoạn nào chiếm tỷ lệ lỗi cao nhất?
+
+— Bỏ qua
+A.
+Giai đoạn lập trình mã nguồn.
+B.
+Giai đoạn phân tích và đặc tả yêu cầu.
+Đáp án đúng
+C.
+Giai đoạn thiết kế kiến trúc hệ thống.
+D.
+Giai đoạn triển khai và bảo trì sản phẩm.
+7
+Hoạt động gỡ lỗi hay gỡ lỗi (Debug) bao gồm những công việc chính nào?
+
+— Bỏ qua
+A.
+Lập kế hoạch kiểm thử và viết kịch bản cho các ca thử nghiệm.
+B.
+Chạy chương trình, đánh giá chất lượng và báo cáo lỗi cho sếp.
+C.
+Thu thập yêu cầu từ phía khách hàng và thiết kế giao diện ứng dụng.
+D.
+Xác định nguyên nhân, định vị lỗi và tiến hành sửa chữa lỗi đó.
+Đáp án đúng
+8
+Nhận định nào sau đây là ĐÚNG khi nói về quá trình gỡ lỗi (Debug)?
+
+— Bỏ qua
+A.
+Quá trình gỡ lỗi luôn luôn tìm ra nguyên nhân của mọi lỗi hệ thống.
+B.
+Trong quá trình gỡ lỗi có thể tìm ra nguyên nhân hoặc không.
+Đáp án đúng
+C.
+Gỡ lỗi là công việc bắt buộc của kiểm thử viên sau khi viết test case.
+D.
+Gỡ lỗi chỉ được thực hiện sau khi phần mềm đã phát hành ra thị trường.
+9
+Quá trình kiểm chứng (Verification) trong kiểm thử phần mềm nhằm đảm bảo điều gì?
+
+— Bỏ qua
+A.
+Sản phẩm phần mềm đáp ứng tối đa kỳ vọng của các nhà đầu tư.
+B.
+Sản phẩm phần mềm thỏa mãn hoàn toàn mọi nhu cầu của khách hàng.
+C.
+Một sản phẩm phần mềm thỏa mãn chính xác bản đặc tả của nó.
+Đáp án đúng
+D.
+Một sản phẩm phần mềm chạy tốt trên mọi môi trường phần cứng.
+10
+Quá trình thẩm định (Validation) trong kiểm thử phần mềm tập trung vào mục tiêu nào?
+
+— Bỏ qua
+A.
+Đảm bảo mã nguồn tối ưu hóa hiệu năng và không bị trùng lặp code.
+B.
+Đảm bảo cấu trúc phần mềm tuân thủ đúng bản thiết kế kiến trúc.
+C.
+Đảm bảo sản phẩm phần mềm chạy đúng theo tài liệu đặc tả kỹ thuật.
+D.
+Đảm bảo sản phẩm đáp ứng được yêu cầu của người dùng.
+Đáp án đúng
+11
+Một Ca kiểm thử (Test Case) tiêu chuẩn bao gồm các thành phần cốt lõi nào?
+
+— Bỏ qua
+A.
+Tập dữ liệu thử, điều kiện thực thi và kết quả mong đợi.
+Đáp án đúng
+B.
+Tên người kiểm thử, công cụ tự động và thời gian chạy máy.
+C.
+Đoạn mã lập trình, giao diện thiết kế và biểu đồ lỗi hệ thống.
+D.
+Tài liệu phân tích, ngân sách dự án và cấu hình máy chủ chạy.
+12
+Trong sơ đồ hoạt động ca kiểm thử, kết quả mong đợi được lấy từ nguồn nào?
+
+— Bỏ qua
+A.
+Từ ý kiến chủ quan của kiểm thử viên khi chạy ứng dụng.
+B.
+Từ kết quả thực tế thu được sau khi thực thi chương trình.
+C.
+Từ bản đặc tả yêu cầu của dự án phần mềm được phê duyệt.
+Đáp án đúng
+D.
+Từ đoạn mã nguồn do lập trình viên cung cấp trước khi test.
+13
+Ai là người thực hiện việc đối chiếu kết quả thực tế với kết quả mong đợi để đưa ra phán xét kiểm thử?
+
+— Bỏ qua
+A.
+Lập trình viên.
+B.
+Quản trị dự án.
+C.
+Kiểm thử viên.
+Đáp án đúng
+D.
+Giảng viên phụ trách.
+14
+Sự tin cậy (Reliability) trong vai trò bảo đảm chất lượng phần mềm hướng tới điều gì?
+
+— Bỏ qua
+A.
+Giao diện ứng dụng bố trí khoa học, giúp người dùng dễ dàng thao tác.
+B.
+Phần mềm tiêu tốn ít dung lượng bộ nhớ và xử lý dữ liệu nhanh chóng.
+C.
+Hệ thống có khả năng ngăn chặn mọi cuộc tấn công độc hại từ bên ngoài.
+D.
+Hệ thống hoạt động ổn định, chính xác và không xảy ra sự cố bất ngờ.
+Đáp án đúng
+15
+Đặc tính "Tính hiệu quả" (Efficiency) của phần mềm tập trung vào khía cạnh nào?
+
+— Bỏ qua
+A.
+Tối ưu hóa việc sử dụng tài nguyên và thời gian xử lý của hệ thống.
+Đáp án đúng
+B.
+Khả năng bảo mật thông tin và mã hóa dữ liệu người dùng tuyệt đối.
+C.
+Khả năng dễ dàng nâng cấp, sửa lỗi và thay đổi cấu trúc mã nguồn.
+D.
+Độ bền bỉ của phần mềm khi chạy liên tục trên các thiết bị di động.
+16
+Vai trò của đặc tính "Sự an toàn" (Security) trong kiểm thử phần mềm là gì?
+
+— Bỏ qua
+A.
+Đảm bảo mã nguồn dễ bảo trì khi có thành viên mới tham gia đội ngũ.
+B.
+Đảm bảo hệ thống xử lý được lượng giao dịch lớn trong cùng một giây.
+C.
+Đảm bảo hệ thống bảo vệ dữ liệu và chống lại các truy cập trái phép.
+Đáp án đúng
+D.
+Đảm bảo phần mềm tương thích tốt với nhiều trình duyệt web khác nhau.
+17
+Đặc tính "Tính bảo trì" (Maintainability) của sản phẩm phần mềm có ý nghĩa gì?
+
+— Bỏ qua
+A.
+Giúp người dùng thực hiện các thao tác trên phần mềm nhanh chóng hơn.
+B.
+Giúp việc phát hiện lỗi, sửa lỗi và cập nhật chức năng dễ dàng hơn.
+Đáp án đúng
+C.
+Giúp hệ thống tự động phục hồi dữ liệu ngay sau khi bị sập nguồn.
+D.
+Giúp giảm thiểu tối đa chi phí mua bản quyền các thư viện hỗ trợ.
+18
+Nhận định nào sau đây phản ánh đúng mối quan hệ về chi phí và thời gian phát hiện lỗi?
+
+— Bỏ qua
+A.
+Lỗi phát hiện càng muộn càng giúp doanh nghiệp tiết kiệm chi phí sửa đổi.
+B.
+Lỗi phát hiện càng sớm càng giúp tránh được rủi ro và giảm thiểu chi phí.
+Đáp án đúng
+C.
+Chi phí sửa lỗi ở mọi giai đoạn trong vòng đời phần mềm là hoàn toàn như nhau.
+D.
+Chi phí sửa lỗi không phụ thuộc vào thời điểm phát hiện lỗi trong dự án.
+19
+Tại sao kiểm thử phần mềm lại trở thành quy trình bắt buộc trong các dự án trên thế giới?
+
+— Bỏ qua
+A.
+Vì kiểm thử giúp lập trình viên không cần tự kiểm tra mã nguồn của mình.
+B.
+Vì kiểm thử giúp tăng doanh thu trực tiếp cho khách hàng ngay khi làm dự án.
+C.
+Vì kiểm thử giúp thay thế hoàn toàn giai đoạn phân tích đặc tả yêu cầu ban đầu.
+D.
+Vì kiểm thử đóng vai trò sống còn để bảo đảm chất lượng của phần mềm.
+Đáp án đúng
+20
+Biểu đồ chi phí sửa lỗi cho thấy giai đoạn nào có chi phí khắc phục lỗi đắt đỏ nhất?
+
+— Bỏ qua
+A.
+Giai đoạn phân tích đặc tả yêu cầu.
+B.
+Giai đoạn thiết kế kiến trúc hệ thống.
+C.
+Giai đoạn thực hiện lập trình mã nguồn.
+D.
+Giai đoạn sản phẩm đã phát hành ra thị trường.
+Đáp án đúng
+21
+Theo số liệu của Capers Jones (1996), chi phí sửa một lỗi ở giai đoạn "Post Release" là bao nhiêu?
+
+— Bỏ qua
+A.
+Khoảng 25 đô la Mỹ.
+B.
+Khoảng 130 đô la Mỹ.
+C.
+Khoảng 1000 đô la Mỹ.
+D.
+Khoảng 14000 đô la Mỹ.
+Đáp án đúng
+22
+Thống kê của Capers Jones cho biết tỷ lệ lỗi phần mềm được sinh ra nhiều nhất ở giai đoạn nào?
+
+— Bỏ qua
+A.
+Giai đoạn viết tài liệu đặc tả yêu cầu hệ thống.
+B.
+Giai đoạn lập trình mã nguồn ứng dụng (Coding).
+Đáp án đúng
+C.
+Giai đoạn kiểm thử tích hợp toàn bộ các module.
+D.
+Giai đoạn thiết kế sơ đồ cơ sở dữ liệu quan hệ.
+23
+Các phương pháp kiểm thử chính dựa trên mức độ chi tiết của mã nguồn bao gồm những gì?
+
+— Bỏ qua
+A.
+Kiểm thử tự động và kiểm thử thủ công bằng tay.
+B.
+Kiểm thử hộp trắng (White-box) và kiểm thử hộp đen (Black-box).
+Đáp án đúng
+C.
+Kiểm thử hiệu năng hệ thống và kiểm thử độ tải tối đa.
+D.
+Kiểm thử hồi quy chức năng và kiểm thử độ phủ mã nguồn.
+24
+Thứ tự các cấp độ kiểm thử tăng dần theo mức độ chi tiết từ nhỏ đến lớn là gì?
+
+— Bỏ qua
+A.
+Hệ thống (System) --> Tích hợp (Integration) --> Đơn vị (Unit).
+B.
+Tích hợp (Integration) --> Hệ thống (System) --> Đơn vị (Unit).
+C.
+Đơn vị (Unit) --> Tích hợp (Integration) --> Hệ thống (System).
+Đáp án đúng
+D.
+Đơn vị (Unit) --> Hệ thống (System) --> Tích hợp (Integration).
+25
+Kiểm thử đơn vị (Unit Test) tập trung vào việc kiểm tra đối tượng nào sau đây?
+
+— Bỏ qua
+A.
+Các thành phần nhỏ nhất của phần mềm như hàm hoặc module.
+Đáp án đúng
+B.
+Toàn bộ hệ thống phần mềm sau khi đã đóng gói hoàn chỉnh.
+C.
+Sự tương tác giữa các ứng dụng của các doanh nghiệp khác nhau.
+D.
+Giao diện trải nghiệm người dùng trên các thiết bị di động.
+26
+Trong quy trình phát triển phần mềm truyền thống, giai đoạn "Kiểm thử" diễn ra ngay sau giai đoạn nào?
+
+— Bỏ qua
+A.
+Giai đoạn phân tích và đặc tả các yêu cầu hệ thống.
+B.
+Giai đoạn khảo sát hiện trạng và đánh giá tính khả thi.
+C.
+Giai đoạn lập trình mã nguồn của sản phẩm phần mềm.
+Đáp án đúng
+D.
+Giai đoạn cài đặt hệ thống và bảo trì sản phẩm về sau.
+27
+Mô hình chữ V (V-model) trong kiểm thử phần mềm nhấn mạnh vai trò cốt lõi nào?
+
+— Bỏ qua
+A.
+Việc viết mã nguồn phải được hoàn thành trước khi thiết kế hệ thống.
+B.
+Khách hàng là người duy nhất tham gia vào tất cả các loại kiểm thử.
+C.
+Kiểm thử chỉ là một giai đoạn độc lập xuất hiện ở cuối vòng đời dự án.
+D.
+Các hoạt động kiểm thử được chuẩn bị song song với các pha phát triển.
+Đáp án đúng
+28
+Trong mô hình chữ V, giai đoạn "Requirements" (Yêu cầu) tương ứng trực tiếp với loại kiểm thử nào?
+
+— Bỏ qua
+A.
+Kiểm thử đơn vị (Unit Test).
+B.
+Kiểm thử tích hợp (Integration Test).
+C.
+Kiểm thử hệ thống (System Test).
+D.
+Kiểm thử chấp nhận (Acceptance Test).
+Đáp án đúng
+29
+Trong mô hình chữ V, giai đoạn "Architectural Design" (Thiết kế kiến trúc) liên kết với loại kiểm thử nào?
+
+— Bỏ qua
+A.
+Kiểm thử cấu trúc hộp trắng.
+B.
+Kiểm thử đơn vị thành phần.
+C.
+Kiểm thử hệ thống tổng thể.
+Đáp án đúng
+D.
+Kiểm thử chấp nhận người dùng.
+30
+Trong mô hình chữ V, giai đoạn "Detailed Design" (Thiết kế chi tiết) song hành cùng loại kiểm thử nào?
+
+— Bỏ qua
+A.
+Kiểm thử chấp nhận sản phẩm.
+B.
+Kiểm thử tích hợp hệ thống.
+Đáp án đúng
+C.
+Kiểm thử hộp đen chức năng.
+D.
+Kiểm thử hệ thống an ninh.
+31
+Ưu điểm nổi bật của mô hình kiểm thử chữ V so với mô hình thác nước truyền thống là gì?
+
+— Bỏ qua
+A.
+Giúp giảm thiểu hoàn toàn số lượng kiểm thử viên cần có trong dự án.
+B.
+Phát hiện lỗi nhanh chóng và có thể quay về các pha liên quan dễ dàng.
+Đáp án đúng
+C.
+Không cần chuẩn bị tài liệu test case trước khi chạy ứng dụng thực tế.
+D.
+Giúp lập trình viên viết mã nguồn nhanh hơn mà không cần đọc thiết kế.
+32
+Một trong những nhược điểm của mô hình chữ V được nhắc đến trong tài liệu là gì?
+
+— Bỏ qua
+A.
+Khó xác định thời gian và có thể ảnh hưởng tâm lý lập trình viên.
+Đáp án đúng
+B.
+Không cho phép thực hiện kiểm thử tự động bằng công cụ Selenium.
+C.
+Đòi hỏi khách hàng phải biết lập trình để kiểm tra mã nguồn sản phẩm.
+D.
+Chỉ áp dụng được cho các dự án phát triển ứng dụng trên nền tảng Web.
+33
+Khi tiến hành Kiểm thử đơn vị, kỹ thuật kiểm thử nào có thể được áp dụng?
+
+— Bỏ qua
+A.
+Kiểm thử tải hệ thống và kiểm thử cấu hình phần cứng.
+B.
+Kiểm thử chấp nhận và kiểm thử luồng nghiệp vụ tác nghiệp.
+C.
+Kiểm thử chức năng (hộp đen) và kiểm thử cấu trúc (hộp trắng).
+Đáp án đúng
+D.
+Kiểm thử độ bảo mật thông tin và kiểm thử khả năng hồi phục dữ liệu.
+34
+Trong quy trình kiểm thử đơn vị, công việc "Develop unit testcase" được thực hiện sau bước nào?
+
+— Bỏ qua
+A.
+Bước lập báo cáo kiểm thử hệ thống (Report Testcase).
+B.
+Bước lập kế hoạch kiểm thử đơn vị (Plan).
+Đáp án đúng
+C.
+Bước xây dựng các module giả lập hệ thống (Develop stub).
+D.
+Bước kết thúc hoàn toàn quá trình kiểm thử dự án (End).
+35
+Khái niệm "Stub" và "Driver" thường được tạo ra và sử dụng trong cấp độ kiểm thử nào?
+
+— Bỏ qua
+A.
+Kiểm thử đơn vị (Unit Test).
+Đáp án đúng
+B.
+Kiểm thử hệ thống (System Test).
+C.
+Kiểm thử hiệu năng (Performance Test).
+D.
+Kiểm thử chấp nhận (Acceptance Test).
+36
+Mục đích chính của Kiểm thử tích hợp (Integration Test) là gì?
+
+— Bỏ qua
+A.
+Kiểm tra xem phần mềm có chạy mượt mà trên máy tính của khách hàng không.
+B.
+Đánh giá giao diện phần mềm có thân thiện với người sử dụng hay không.
+C.
+Tìm kiếm lỗi xuất hiện trong mối quan hệ giữa các thực thể tích hợp.
+Đáp án đúng
+D.
+Thử nghiệm khả năng chịu tải của hệ thống khi có hàng triệu người dùng.
+37
+Tài liệu đề cập đến bao nhiêu chiến lược chính trong Kiểm thử tích hợp?
+
+— Bỏ qua
+A.
+Có 2 chiến lược chính.
+B.
+Có 3 chiến lược chính.
+Đáp án đúng
+C.
+Có 4 chiến lược chính.
+D.
+Có 5 chiến lược chính.
+38
+Ba chiến lược chính trong Kiểm thử tích hợp được liệt kê bao gồm những gì?
+
+— Bỏ qua
+A.
+Kiểm thử hộp trắng, kiểm thử hộp đen và kiểm thử hộp xám.
+B.
+Kiểm thử thủ công, kiểm thử tự động và kiểm thử bán tự động.
+C.
+Kiểm thử từ trên xuống, từ dưới lên và theo chức năng.
+Đáp án đúng
+D.
+Kiểm thừ đơn vị, kiểm thừ hệ thống và kiểm thừ chấp nhận sản phẩm.
+39
+Kiểm thử hệ thống (System Test) dựa vào loại tài liệu nào làm căn cứ thực hiện?
+
+— Bỏ qua
+A.
+Bản báo cáo kết quả kiểm thử đơn vị của lập trình viên.
+B.
+Đoạn mã nguồn chi tiết của các chức năng trong module.
+C.
+Bản đặc tả yêu cầu phần mềm của dự án (SRS).
+Đáp án đúng
+D.
+Sơ đồ thiết kế chi tiết các bảng trong cơ sở dữ liệu.
+40
+Nội dung của Kiểm thử hệ thống bao gồm những thành phần nào sau đây?
+
+— Bỏ qua
+A.
+Chức năng hệ thống, tính toàn vẹn, kiểm thử tải và hiệu năng.
+Đáp án đúng
+B.
+Kiểm thử cấu trúc code, kiểm thử hàm, kiểm thử nhánh logic.
+C.
+Kiểm thử giao diện biểu mẫu, báo cáo và luồng tài liệu tác nghiệp.
+D.
+Kiểm thử từng câu lệnh đơn lẻ, kiểm thử điều kiện vòng lặp vô hạn.
+41
+Loại kiểm thử nào nhằm tìm kiếm lỗi trong các đặc trưng của hệ thống so với đặc tả?
+
+— Bỏ qua
+A.
+Kiểm thử đơn vị (Unit Test).
+B.
+Kiểm thử tích hợp (Integration Test).
+C.
+Kiểm thử hệ thống (System Test).
+Đáp án đúng
+D.
+Kiểm thử thành phần (Module Test).
+42
+"Stress test" (Kiểm thử khắc nghiệt) thuộc cấp độ kiểm thử nào trong quy trình?
+
+— Bỏ qua
+A.
+Kiểm thử đơn vị.
+B.
+Kiểm thử tích hợp.
+C.
+Kiểm thử hệ thống.
+Đáp án đúng
+D.
+Kiểm thử chấp nhận.
+43
+Mục tiêu chính của Kiểm thử chấp nhận (Acceptance Test) là gì?
+
+— Bỏ qua
+A.
+Đảm bảo các hàm lập trình được viết tối ưu nhất và không có cảnh báo vàng.
+B.
+Kiểm tra sự thỏa mãn các yêu cầu của người dùng (khách hàng).
+Đáp án đúng
+C.
+Giúp đội ngũ phát triển tìm ra các lỗi cú pháp lệnh trong mã nguồn.
+D.
+Đo lường tốc độ phản hồi của máy chủ khi cơ sở dữ liệu bị quá tải.
+44
+Nội dung kiểm thử của cấp độ Kiểm thử chấp nhận bao gồm yếu tố nào?
+
+— Bỏ qua
+A.
+Cấu trúc câu lệnh điều kiện và độ phủ của các nhánh logic trong code.
+B.
+Khả năng chịu tải của CPU máy chủ khi chạy các thuật toán phức tạp.
+C.
+Mối liên kết giao tiếp dữ liệu giữa các module độc lập với nhau.
+D.
+Qui trình tác nghiệp, biểu mẫu, báo cáo và các trường hợp sử dụng.
+Đáp án đúng
+45
+Sử dụng các trường hợp sử dụng (Use Case) và kịch bản (Scenarios) là đặc trưng của loại kiểm thử nào?
+
+— Bỏ qua
+A.
+Kiểm thừ đơn vị.
+B.
+Kiểm thừ tích hợp.
+C.
+Kiểm thừ hệ thống.
+D.
+Kiểm thử chấp nhận.
+Đáp án đúng
+46
+Theo tiêu chuẩn hoàn thành kiểm thử, một trong những mục tiêu độ tin cậy được đưa ra là gì?
+
+— Bỏ qua
+A.
+95% xác suất của 1000 giờ vận hành CPU không xảy ra hỏng hóc.
+Đáp án đúng
+B.
+Hệ thống phải chạy liên tục trong 100 giờ mà không tiêu tốn bộ nhớ RAM.
+C.
+Tìm ra chính xác 100% tất cả các lỗi lớn nhỏ tồn tại trong mã nguồn phần mềm.
+D.
+Toàn bộ mã nguồn chương trình phải được kiểm thử bằng phương pháp hộp trắng.
+47
+Trong công thức tính toán hỏng hóc dự kiến f(t), biến số t đại diện cho đại lượng nào?
+
+— Bỏ qua
+A.
+Số lượng lỗi hệ thống tích lũy được phát hiện trong một ngày.
+B.
+Mật độ lỗi xuất hiện trên một dòng mã nguồn của chương trình.
+C.
+Khoảng thời gian thực hiện quá trình kiểm thử phần mềm.
+Đáp án đúng
+D.
+Tổng số lượng kiểm thử viên tham gia vào dự án tại thời điểm t.
+48
+Trong công thức tính toán hỏng hóc, tham số I_0 (I0 số 0 nhỏ gốc dưới chữ I) thể hiện điều gì?
+
+— Bỏ qua
+A.
+Số lượng ca kiểm thử tự động đã được lập trình sẵn bằng Selenium.
+B.
+Tỷ lệ phần trăm chi phí sửa lỗi phát sinh ở giai đoạn phát hành sản phẩm.
+C.
+Mật độ hỏng phần mềm ban đầu vào lúc bắt đầu quá trình kiểm thử.
+Đáp án đúng
+D.
+Tổng số lỗi tối đa mà khách hàng chấp nhận khi nhận bàn giao sản phẩm.
+49
+Ý nghĩa của tham số $p$ trong mô hình tiêu chuẩn hoàn thành kiểm thử là gì?
+
+— Bỏ qua
+A.
+Tổng số lượng nhân sự tham gia vào quy trình thẩm định dự án phần mềm.
+B.
+Chi phí trung bình để sửa chữa một lỗi nghiêm trọng sau khi phát hành.
+C.
+Xác suất hệ thống tự động phục hồi dữ liệu khi bị tấn công mạng.
+D.
+Việc giảm theo hàm mũ trong mật độ hỏng khi lỗi được phát hiện và sửa đổi.
+Đáp án đúng
+50
+Câu nói nổi tiếng "Kiểm thử là một quá trình thực thi một chương trình với mục đích tìm ra lỗi" là của ai?
+
+— Bỏ qua
+A.
+Myers.
+Đáp án đúng
+B.
+Capers Jones.
+C.
+Phi dnc.
+D.
+Selenium.

@@ -1,0 +1,650 @@
+1
+Phương pháp kiểm thử hộp đen dựa trên yếu tố nào để thực hiện việc kiểm tra phần mềm?
+
+✓ Đúng
+A.
+Dựa trên việc phân tích cấu trúc các câu lệnh rẽ nhánh và thuật toán bên trong.
+B.
+Dựa trên số lượng dòng mã nguồn được lập trình viên viết ra trong module.
+C.
+Dựa trên đầu vào và đầu ra của chương trình mà không quan tâm tới code bên trong.
+Đáp án đúng
+D.
+Dựa trên các công cụ tự động để quét các lỗ hổng bảo mật của tệp mã nguồn thô.
+2
+Nhận định nào sau đây ĐÚNG về yêu cầu kiến thức đối với kỹ sư kiểm thử hộp đen?
+
+✓ Đúng
+A.
+Phải có khả năng tối ưu hóa cấu trúc bộ nhớ và chỉnh sửa mã nguồn trực tiếp.
+B.
+Không yêu cầu kỹ sư kiểm thử cần phải có bất kỳ kiến thức về mã hoặc thuật toán.
+Đáp án đúng
+C.
+Bắt buộc phải thành thạo ngôn ngữ lập trình C# hệ thống và cấu trúc dữ liệu mảng.
+D.
+Yêu cầu bắt buộc phải hiểu rõ sơ đồ kiến trúc các bảng trong cơ sở dữ liệu.
+3
+Bản thiết kế cho các trường hợp kiểm thử hộp đen được xây dựng chủ yếu từ nguồn nào?
+
+✓ Đúng
+A.
+Từ kết quả chạy thực tế của các hàm chức năng do lập trình viên tự thực hiện.
+B.
+Từ danh sách các thư viện liên kết động được nạp vào bộ nhớ khi ứng dụng chạy.
+C.
+Từ bảng tổng hợp các lỗi cú pháp lệnh thu được ở giai đoạn gỡ lỗi (debug).
+D.
+Từ việc thực hiện quy trình phân tích tài liệu đặc tả sản phẩm phần mềm.
+Đáp án đúng
+4
+Khẳng định nào sau đây phản ánh đúng phạm vi áp dụng của phương pháp kiểm thử hộp đen?
+
+✓ Đúng
+A.
+Chỉ dùng cho các mức kiểm thử đơn vị cơ bản được thực hiện bởi nhà phát triển.
+B.
+Chỉ áp dụng được khi phần mềm đã hoàn thành và tiến hành cài đặt cho người dùng.
+C.
+Có thể áp dụng được tại tất cả các mức của quy trình kiểm thử phần mềm.
+Đáp án đúng
+D.
+Chỉ sử dụng trong giai đoạn khảo sát hiện trạng và đánh giá tính khả thi dự án.
+5
+Mức kiểm thừ đơn vị, kiểm thừ thành phần và kiểm thừ tích hợp bằng phương pháp hộp đen dựa trên?
+
+✓ Đúng
+A.
+Thiết kế hoặc tài liệu đặc tả yêu cầu người dùng đối với các module hệ thống.
+Đáp án đúng
+B.
+Biểu đồ cấu trúc các vòng lặp logic nằm sâu bên trong hàm xử lý toán học.
+C.
+Kinh nghiệm chủ quan của các chuyên gia quản trị hạ tầng mạng diện rộng.
+D.
+Bản hợp đồng nghiệm thu thanh lý tài chính đã được đại diện hai bên ký duyệt.
+6
+Mức kiểm thừ hệ thống hay kiểm thừ chấp nhận bằng phương pháp hộp đen dựa trên cơ sở nào?
+
+— Bỏ qua
+A.
+Dựa trên các lỗi logic tĩnh thường xuất hiện trong mã nguồn của lập trình viên.
+B.
+Dựa trên yêu cầu và kỳ vọng của người dùng về tính năng hoạt động của hệ thống.
+Đáp án đúng
+C.
+Dựa trên độ phủ của các nhánh câu lệnh sau khi chạy công cụ test tự động.
+D.
+Dựa trên số lượng thiết bị phần cứng máy tính được đơn vị mua sắm bổ sung.
+7
+Hai kỹ thuật cốt lõi được nhắc đến đầu tiên trong phương pháp kiểm thử hộp đen là gì?
+
+— Bỏ qua
+A.
+Kiểm thử hộp trắng và đo lường độ tải tối đa của hệ thống máy chủ mạng.
+B.
+Phân tích giá trị biên và thực hiện phân chia lớp tương đương dữ liệu.
+Đáp án đúng
+C.
+Quét lỗ hổng bảo mật an ninh và kiểm tra luồng nghiệp vụ tác nghiệp biểu mẫu.
+D.
+Tạo các module giả lập Stub và viết chương trình điều khiển Driver hệ thống.
+8
+Bản chất của kỹ thuật phân chia lớp tương đương là gì?
+
+— Bỏ qua
+A.
+Phân chia miền các giá trị đầu vào hoặc đầu ra thành các nhóm có cùng tính chất.
+Đáp án đúng
+B.
+Phân chia cấu trúc mã nguồn thành các đoạn code có độ dài ký tự bằng nhau.
+C.
+Chia nhỏ nhân sự kiểm thử viên thành các tổ độc lập theo từng lĩnh vực nghiệp vụ.
+D.
+Tách biệt cơ sở dữ liệu quan hệ thành nhiều bảng độc lập để chạy truy vấn SQL.
+9
+Quy tắc hoạt động của các phần tử nằm trong cùng một lớp tương đương được quy định như thế nào?
+
+— Bỏ qua
+A.
+Phải tiêu tốn dung lượng bộ nhớ máy tính hoàn toàn tương đương nhau khi xử lý.
+B.
+Phải được viết bởi cùng một kỹ sư lập trình trong suốt vòng đời của dự án phần mềm.
+C.
+Phải nằm sát cạnh các điểm nút biên của miền dữ liệu đầu vào hợp lệ hệ thống.
+D.
+Nếu giá trị trong nhóm hoạt động đúng thì tất cả giá trị nhóm đó cũng đúng và ngược lại.
+Đáp án đúng
+10
+Trong bài toán nhập điểm môn học từ 0 đến 10, tập hợp nào đại diện cho lớp hợp lệ?
+
+— Bỏ qua
+A.
+Lớp bao gồm toàn bộ các số nguyên âm nằm trong khoảng nhỏ hơn số không.
+B.
+Lớp bao gồm toàn bộ các giá trị điểm số thực nằm trong miền từ 0 đến 10.
+Đáp án đúng
+C.
+Lớp chứa các ký tự chữ cái tiếng Anh hoặc để trống hoàn toàn ô nhập liệu dữ liệu.
+D.
+Lớp chứa các số thập phân lớn hơn 10 được định nghĩa trong tệp cấu hình hệ thống.
+11
+Yếu tố nào sau đây được xếp vào lớp điểm KHÔNG hợp lệ của bài toán nhập điểm môn học?
+
+— Bỏ qua
+A.
+Giá trị điểm số thực nằm tại vị trí chính giữa của miền là số 5.
+B.
+Giá trị điểm số nguyên nằm tại điểm nút biên dưới là số không hoàn toàn.
+C.
+Giá trị điểm số thực nằm tại điểm nút biên trên là số 10 tiêu chuẩn.
+D.
+Giá trị điểm nhỏ hơn 0, lớn hơn 10, không nhập hoặc nhập các ký tự chữ cái.
+Đáp án đúng
+12
+Trong bài toán nhập điểm từ 0 đến 10, ca kiểm thử (tc1) người dùng nhập số 8 mang lại kết quả gì?
+
+— Bỏ qua
+A.
+Hệ thống xử lý dữ liệu và thông báo thực hiện hành động thành công.
+Đáp án đúng
+B.
+Ứng dụng lập tức bị sập và văng ra lỗi ngoại lệ FormatException hệ thống.
+C.
+Chương trình hiển thị chấm tròn màu đỏ báo hiệu ca kiểm thử bị thất bại.
+D.
+Màn hình máy tính hiển thị thông báo yêu cầu người dùng phải nhập lại điểm mới.
+13
+Ca kiểm thử nhập số điểm nhỏ hơn không (tc2) hướng tới việc kiểm tra điều gì của hệ thống?
+
+— Bỏ qua
+A.
+Đo lường tốc độ phản hồi của máy chủ khi nhận một số nguyên dương bất kỳ.
+B.
+Xác nhận khả năng tính toán điểm trung bình cộng của các module thành phần.
+C.
+Kiểm tra xem hệ thống có thông báo kết quả thất bại (rejection) đúng hay không.
+Đáp án đúng
+D.
+Đánh giá tính thân thiện của giao diện đồ họa đối với người sử dụng cuối cùng.
+14
+Lý do cốt lõi nào khiến việc kiểm thử toàn bộ các đầu vào là KHÔNG THỂ thực hiện được?
+
+— Bỏ qua
+A.
+Vì số lượng các trường hợp đầu vào có thể là vô hạn hoặc cực kỳ lớn trên thực tế.
+Đáp án đúng
+B.
+Vì các lập trình viên không cung cấp đầy đủ tài liệu hướng dẫn giải thuật cho tester.
+C.
+Vì phần mềm NUnit GUI bản cũ không hỗ trợ chạy quá nhiều kịch bản test một lúc.
+D.
+Vì các kiểm thử viên không được phép sử dụng tài liệu giấy khi chạy ứng dụng máy.
+15
+Mục tiêu tối thượng của việc giới hạn một tập con các trường hợp đầu vào có thể là gì?
+
+— Bỏ qua
+A.
+Giúp giảm bớt chi phí mua bản quyền các công cụ hỗ trợ kiểm thử tự động hệ thống.
+B.
+Để lập trình viên tự tin viết mã nguồn mà không cần quan tâm đến lỗi cú pháp lệnh.
+C.
+Lựa chọn tập con đúng, có xác suất cao nhất phát hiện hầu hết các lỗi phần mềm.
+Đáp án đúng
+D.
+Đảm bảo tất cả các chức năng của ứng dụng đều được chạy trên môi trường thực tế.
+16
+Lợi ích trực tiếp thu được khi áp dụng hiệu quả phương pháp kiểm thừ hộp đen là gì?
+
+— Bỏ qua
+A.
+Giúp thay thế hoàn toàn vai trò quản lý tổng thể dự án của vị trí Test Manager.
+B.
+Giúp giảm đáng kể lượng Test case cần phải thiết kế mà vẫn đảm bảo độ bao phủ lỗi.
+Đáp án đúng
+C.
+Tăng số dòng mã nguồn lập trình được viết ra trong các file của chương trình chính.
+D.
+Loại bỏ hoàn toàn giai đoạn viết tài liệu báo cáo tiến độ kiểm thử Test Report.
+17
+Theo nguyên tắc chọn lớp tương đương tiêu chuẩn, chúng ta cần chọn ít nhất bao nhiêu lớp?
+
+— Bỏ qua
+A.
+Cần chọn ít nhất 2 lớp bao gồm một lớp giá trị âm và một lớp giá trị dương hệ thống.
+B.
+Cần chọn 3 lớp bao gồm 1 lớp lớn hơn, 1 lớp nhỏ hơn và 1 lớp các giá trị hợp lệ.
+Đáp án đúng
+C.
+Cần chọn 4 lớp bao gồm hai lớp biên hợp lệ và hai lớp biên không hợp lệ dữ liệu.
+D.
+Cần chọn 5 lớp bao gồm cực đại, cực tiểu, hai cận biên và một giá trị nằm ở giữa.
+18
+Trong bảng cấu trúc thiết kế kiểm thử hộp đen, trường "Test design item number" chỉ ra điều gì?
+
+— Bỏ qua
+A.
+Chỉ ra mã đặc tả yêu cầu người dùng liên hệ trực tiếp với ca kiểm thử hiện tại.
+B.
+Chỉ ra kiểu miền dữ liệu đầu vào hoặc đầu ra được dùng để phân loại phân lớp.
+C.
+Là mã duy nhất chỉ phần tử thiết kế kiểm thử được lưu trữ trong hệ thống dự án.
+Đáp án đúng
+D.
+Chỉ ra bất kỳ giả thuyết kỹ thuật nào liên quan đến quá trình chạy thử nghiệm phần mềm.
+19
+Trường thông tin "Traces" trong bảng thiết kế kiểm thử mang ý nghĩa gì?
+
+— Bỏ qua
+A.
+Chỉ ra mã đặc tả liên hệ trực tiếp với phần tử kiểm thử đang được xem xét.
+Đáp án đúng
+B.
+Liệt kê toàn bộ danh sách các biến và kiểu dữ liệu có trong chương trình chính.
+C.
+Mô tả các bước thực hiện chi tiết của kịch bản test case trên màn hình console.
+D.
+Đánh giá trạng thái thành công hay thất bại của ca kiểm thử sau khi bấm nút Run.
+20
+Trường thông tin "Based on" trong cấu trúc thiết kế kiểm thử hộp đen dùng để làm gì?
+
+— Bỏ qua
+A.
+Liệt kê tên các nhân sự chịu trách nhiệm viết kịch bản test cho chức năng module.
+B.
+Mô tả nội dung chữ hiển thị bên trong các thông điệp cảnh báo lỗi của ứng dụng.
+C.
+Chỉ ra kiểu miền (ví dụ Input hoặc Output) được dùng để phân chia lớp tương đương.
+Đáp án đúng
+D.
+Xác định tổng số lượng thời gian dự kiến cần thiết để chạy xong một chu trình test.
+21
+Ký hiệu viết tắt "VC" trong cột phân loại kiểu (Type) có nghĩa là gì?
+
+— Bỏ qua
+A.
+Đại diện cho một lớp các giá trị đầu vào hợp lệ (Valid Class).
+Đáp án đúng
+B.
+Đại diện cho một lớp các giá trị đầu vào không hợp lệ (Invalid Class).
+C.
+Đại diện cho một điểm nút biên nằm trong vùng hợp lệ (Valid Boundary).
+D.
+Đại diện cho một điểm nút biên nằm ngoài vùng hợp lệ (Invalid Boundary).
+22
+Ký hiệu viết tắt "IC" trong cột loại thiết kế kiểm thử hộp đen đại diện cho điều gì?
+
+— Bỏ qua
+A.
+Biên hợp lệ thỏa mãn chính xác các điều kiện logic đặt ra của bài toán kỹ thuật.
+B.
+Biên không hợp lệ nằm ngay sát vạch phân cách của miền giá trị hệ thống phần mềm.
+C.
+Lớp các giá trị hợp lệ dùng để kiểm tra tính năng hoạt động bình thường của ứng dụng.
+D.
+Lớp các giá trị không hợp lệ phục vụ kiểm tra khả năng xử lý lỗi (Invalid Class).
+Đáp án đúng
+23
+Hai ký hiệu "VB" và "IB" lần lượt dùng để chỉ các thành phần nào trong bảng thiết kế?
+
+— Bỏ qua
+A.
+Lớp giá trị hợp lệ và Lớp giá trị không hợp lệ của miền dữ liệu đầu vào.
+B.
+Kết quả thực tế thành công và Kết quả thực tế thất bại hiển thị trên giao diện NUnit.
+C.
+Biên hợp lệ (Valid Boundary) và Biên không hợp lệ (Invalid Boundary) của lớp tương đương.
+Đáp án đúng
+D.
+Mã định danh duy nhất của ca kiểm thử và Mã phân tích đặc tả yêu cầu của khách hàng.
+24
+Trong bảng thiết kế kiểm thử, cột kí hiệu chữ "BT" mang ý nghĩa kỹ thuật gì?
+
+— Bỏ qua
+A.
+Mô tả mã định danh duy nhất của điều kiện kiểm thử đang được xem xét đánh giá.
+B.
+Liệt kê toàn bộ các bước thực hiện thao tác gõ phím trên màn hình đen console.
+C.
+Chỉ ra giá trị biên có thuộc về lớp tương đương đang xét hay không.
+Đáp án đúng
+D.
+Xác định kiểu miền dữ liệu được dùng để phân chia các nhóm tính chất của biến.
+25
+Trong bảng ví dụ tính giá vận chuyển (item 11), giả thuyết (Assumptions) quy định điều gì?
+
+— Bỏ qua
+A.
+Giá không thể là số âm và bước tăng nhỏ nhất là chính xác 1 cent.
+Đáp án đúng
+B.
+Giá trị đơn hàng phải luôn luôn lớn hơn số tiền 100 Euro mới được giảm phí.
+C.
+Người dùng bắt buộc phải nhập dữ liệu dưới dạng ký tự chữ cái tiếng Anh cổ điển.
+D.
+Hệ thống tự động từ chối tất cả các giao dịch được thực hiện vào ban đêm.
+26
+Với đặc tả lớp hợp lệ VC là 0 <= shipment price <= 100, điều kiện nào thuộc nhóm biên hợp lệ VB?
+
+— Bỏ qua
+A.
+Giá trị shipment price nhận giá trị số thực âm là -0.01 Euro.
+B.
+Giá trị shipment price vượt ngưỡng giới hạn trên là số 100.01 Euro.
+C.
+Ô nhập liệu giá trị shipment price bị để trống hoặc chứa các ký tự chữ cái.
+D.
+Giá trị shipment price bằng chính xác 0.00 hoặc bằng chính xác 100.00.
+Đáp án đúng
+27
+Điều kiện "shipment price > 100" được phân loại vào kiểu (Type) nào trong bảng thiết kế?
+
+— Bỏ qua
+A.
+Kiểu lớp hợp lệ (VC) phục vụ kiểm tra đường đi màu hồng hệ thống.
+B.
+Kiểu biên hợp lệ (VB) nằm tại điểm nút giới hạn trên của miền dữ liệu.
+C.
+Kiểu lớp không hợp lệ (IC) phục vụ kiểm tra xử lý ngoại lệ đầu vào.
+Đáp án đúng
+D.
+Kiểu biên không hợp lệ (IB) nằm sát cạnh vạch chia của lớp tính toán phí.
+28
+Dựa trên bảng Test case (item 11), ca kiểm thử TC1-1 với Input Price = -25.00 cho ra kết quả mong đợi là gì?
+
+— Bỏ qua
+A.
+Hệ thống thực hiện hành động từ chối xử lý hoặc báo lỗi dữ liệu (rejection).
+Đáp án đúng
+B.
+Chương trình chạy trót lọt và in ra thông báo chấp nhận dữ liệu thành công (OK).
+C.
+Giao diện ứng dụng NUnit GUI lập tức chuyển sang chấm tròn hiển thị màu xanh.
+D.
+Màn hình console cho phép tính toán mức phí vận chuyển giảm giá 5% hóa đơn.
+29
+Ca kiểm thử nào sau đây mang lại kết quả mong đợi chấp nhận dữ liệu (OK) trong bảng Test case?
+
+— Bỏ qua
+A.
+Ca kiểm thử TC1-3 với giá trị nhập vào Price bằng chính xác -0.01 Euro.
+B.
+Ca kiểm thử TC1-9 với giá trị nhập vào Price bằng chính xác 100.01 Euro.
+C.
+Ca kiểm thử TC1-6 với giá trị nhập vào Price bằng chính xác 47.00 Euro.
+Đáp án đúng
+D.
+Ca kiểm thử TC1-13 với chuỗi dữ liệu nhập ký tự dạng chữ cái "abcd.nn".
+30
+Khi thực hiện kiểm thử ô nhập dữ liệu bị để trống (TC1-12), hệ thống phản hồi thế nào?
+
+— Bỏ qua
+A.
+Tự động điền giá trị mặc định bằng số không vào ô nhập liệu để chạy tiếp.
+B.
+Tính toán mức chi phí vận chuyển bình thường như các trường hợp hợp lệ hợp pháp.
+C.
+Văng ra lỗi hệ thống nghiêm trọng phá hủy cấu trúc bộ nhớ của máy chủ lưu trữ.
+D.
+Thực hiện hành động từ chối xử lý và đưa ra thông báo trạng thái lỗi (rejection).
+Đáp án đúng
+31
+Giá trị biên (Boundary Value) được định nghĩa một cách chính xác là gì?
+
+— Bỏ qua
+A.
+Là giá trị nằm tại vị trí biên phân cách của một lớp tương đương dữ liệu.
+Đáp án đúng
+B.
+Là giá trị trung bình cộng của tất cả các phần tử có trong nhóm tính chất hợp lệ.
+C.
+Là con số lớn nhất có thể nhập vào máy tính mà không làm treo vi mạch xử lý.
+D.
+Là chuỗi ký tự đặc biệt dùng để bẻ gãy các câu lệnh điều kiện rẽ nhánh trong code.
+32
+Trong trường hợp không có giá trị biên cụ thể, kỹ sư kiểm thử nên lựa chọn các giá trị nào?
+
+— Bỏ qua
+A.
+Chọn các giá trị ngẫu nhiên nằm cách xa vùng biên để tăng độ bao phủ của dữ liệu.
+B.
+Chọn các hằng số mặc định được thiết lập sẵn bên trong cơ sở dữ liệu quan hệ.
+C.
+Tiến hành lấy các giá trị nằm xung quanh điểm nút biên phân chia đó để kiểm tra.
+Đáp án đúng
+D.
+Bỏ qua hoàn toàn bước phân tích biên và chuyển sang viết mã kiểm thử tự động.
+33
+Với điều kiện logic dạng 0 <= dtb < 4, bộ 3 giá trị tiêu chuẩn nào được chọn để test biên?
+
+— Bỏ qua
+A.
+Chọn bộ các con số nguyên thông thường bao gồm số 1, số 2 và số 3 hệ thống.
+B.
+Chọn bộ các số nguyên âm nằm ngoài miền bao gồm số -1, số -2 và số -3 dữ liệu.
+C.
+Tiến hành lựa chọn bộ các giá trị sát nút biên bao gồm số 3.99, số 4 và số 4.1.
+Đáp án đúng
+D.
+Lấy các giá trị cực đại và cực tiểu nằm xa miền dữ liệu như số -100 và số 100.
+34
+Kỹ thuật phân tích giá trị biên tập trung nỗ lực kiểm thử vào khía cạnh nào?
+
+— Bỏ qua
+A.
+Tập trung vào các giá trị tại vùng biên (cạnh lớp tương đương) đầu vào và đầu ra.
+Đáp án đúng
+B.
+Tập trung kiểm tra tính đúng đắn của cấu trúc mã nguồn các hàm toán học nội bộ.
+C.
+Đo lường tổng số thời gian vận hành liên tục của CPU máy chủ trong phòng thí nghiệm.
+D.
+Đánh giá sơ đồ thiết kế kiến trúc các lớp giao tiếp của lập trình viên phát triển.
+35
+Để tối ưu hóa và tăng khả năng phát hiện lỗi biên, thông thường cần lấy bao nhiêu giá trị?
+
+— Bỏ qua
+A.
+Cần lấy 2 giá trị bao gồm một giá trị cực đại giới hạn và một giá trị cực tiểu giới hạn.
+B.
+Cần lấy 3 giá trị bao gồm biên bên trái, biên bên phải và một số nằm ở giữa lớp.
+C.
+Cần lấy 4 giá trị bao gồm hai cận hợp lệ cùng hai cận không hợp lệ của miền dữ liệu.
+D.
+Cần lấy chính xác 5 giá trị đặc trưng bao gồm cực đại, cực tiểu, 2 cận biên và giá trị giữa.
+Đáp án đúng
+36
+Danh mục 5 giá trị biên tiêu chuẩn được gọi tên theo thứ tự kỹ thuật nào ở trang 16?
+
+— Bỏ qua
+A.
+Cực đại dưới, Cực tiểu dưới, Cận giới hạn trên, Cận giới hạn dưới, Giá trị rỗng hệ thống.
+B.
+Giá trị Min, giá trị Cận Min, giá trị Max, giá trị Cận Max và giá trị bình thường.
+Đáp án đúng
+C.
+Biên hợp lệ trái, Biên hợp lệ phải, Biên lỗi trái, Biên lỗi phải, Điểm nút trung tâm.
+D.
+Số nguyên âm nhỏ nhất, Số nguyên dương lớn nhất, Ký tự chữ, Ký tự số, Khoảng trắng.
+37
+Khi kiểm thử biến x với điều kiện biên dạng a <= x <= b, bộ 5 giá trị test case được chọn là gì?
+
+— Bỏ qua
+A.
+Các giá trị x = a; x = a+1; x = (a+b)/2; x = b; x = b-1.
+Đáp án đúng
+B.
+Các giá trị x = a-1; x = a; x = (a+b)/2; x = b; x = b+1.
+C.
+Các giá trị x = a-2; x = a-1; x = (a+b)/2; x = b+1; x = b+2.
+D.
+Các giá trị x = a+1; x = a+2; x = (a+b)/2; x = b-2; x = b-1.
+38
+Theo công thức toán học, nếu một chức năng có n biến độc lập đầu vào thì tổng số lượng test case biên là bao nhiêu?
+
+— Bỏ qua
+A.
+Số lượng ca kiểm thử biên sẽ tăng theo hàm mũ lũy thừa bậc n của số 2.
+B.
+Số lượng ca kiểm thử biên được tính theo công thức nhân hệ số dạng 2n + 1.
+C.
+Số lượng ca kiểm thử biên được xác định cố định bằng hằng số 9 cho mọi bài toán.
+D.
+Số lượng ca kiểm thử biên được xác định chính xác theo công thức 1 + 4n.
+Đáp án đúng
+39
+Khi thực hiện quy trình kỹ thuật "Phân tích biên mạnh", cần phải bổ sung thêm các loại giá trị nào?
+
+— Bỏ qua
+A.
+Cần bổ sung các chuỗi ký tự rỗng và các đoạn văn bản chứa ký hiệu đồ họa đặc biệt.
+B.
+Cần thêm các giá trị ngoài biên gồm Min-, Max+ và giá trị đặc biệt là số không.
+Đáp án đúng
+C.
+Cần thêm các giá trị trung bình cộng của toàn bộ miền giá trị không hợp lệ của biến.
+D.
+Cần thêm các biến toàn cục được định nghĩa sẵn bên trong tệp mã nguồn chương trình.
+40
+Nhận định nào sau đây ĐÚNG khi nói về đặc điểm của kỹ thuật "Phân tích miền giá trị"?
+
+— Bỏ qua
+A.
+Miền giá trị luôn luôn cố định là một chiều và không chịu tác động từ các biến số khác.
+B.
+Miền giá trị chỉ có thể áp dụng cho các bài toán giải phương trình chứa một ẩn số duy nhất.
+C.
+Miền giá trị có thể nhiều chiều, lớp tương đương và giá trị biên phụ thuộc sự kết hợp nhiều biến.
+Đáp án đúng
+D.
+Miền giá trị được xác định hoàn toàn dựa vào cấu trúc sơ đồ khối lập trình của mã nguồn.
+41
+Phương pháp "Bảng quyết định" (Decision Table) trong thiết kế test case được định nghĩa như thế nào?
+
+— Bỏ qua
+A.
+Thiết kế trên cơ sở đưa ra sự mô tả các điều kiện logic và các hành vi kèm theo của hệ thống.
+Đáp án đúng
+B.
+Liệt kê toàn bộ tiền lương và lịch làm việc hàng tháng của đội ngũ nhân sự kiểm thử viên.
+C.
+Vẽ lại sơ đồ kiến trúc phần cứng các thiết bị mạng internet và máy chủ lưu trữ dữ liệu.
+D.
+Viết lại các câu lệnh điều kiện if-else trong file Program.cs của dự án chương trình chính.
+42
+Vai trò cốt lõi của Bảng quyết định (Decision Table) hướng tới việc chỉ ra yếu tố nào?
+
+— Bỏ qua
+A.
+Chỉ ra danh sách các hàm xử lý thuật toán cần được tối ưu cấu trúc vòng lặp mã nguồn.
+B.
+Chỉ ra các hành động của hệ thống dựa trên sự kết hợp các điều kiện, mô tả quy tắc quy định.
+Đáp án đúng
+C.
+Chỉ ra số lượng lỗi tối đa mà lập trình viên được phép mắc phải trong một module thành phần.
+D.
+Chỉ ra các lỗi chính tả xuất hiện trong tài liệu đặc tả yêu cầu nghiệp vụ của khách hàng.
+43
+Trình tự các bước thực hiện phương pháp Bảng quyết định bao gồm những công việc gì ở trang 21?
+
+— Bỏ qua
+A.
+Phân tích điều kiện hành động --> Thêm cột giá trị --> Xác định hành động --> Giảm cột --> Thiết kế test case.
+Đáp án đúng
+B.
+Viết mã nguồn chương trình --> Chạy thử trên console --> Add reference thư viện NUnit --> Bấm Run.
+C.
+Đọc file hangso.txt --> Nhập mảng một chiều --> Sắp xếp tăng giảm dần --> Chèn phần tử đúng vị trí.
+D.
+Lập kế hoạch test plan --> Thiết kế kịch bản test case --> Báo cáo lỗi Test Report --> Thanh lý hợp đồng.
+44
+Dựa trên bảng quyết định giảm giá đơn hàng (item 82), khi Purchaser is member (T) và Value <= 100 Euro (T), hành động hệ thống là gì?
+
+— Bỏ qua
+A.
+Không thực hiện giảm giá tiền và in thông báo yêu cầu đăng ký thẻ thành viên mới vào hóa đơn.
+B.
+Tính toán mức giảm giá chiết khấu 5% đơn hàng và in thông tin tỷ lệ giảm lên hóa đơn.
+Đáp án đúng
+C.
+Tính toán mức giảm giá chiết khấu 10% đơn hàng và in thông tin tỷ lệ giảm lên hóa đơn.
+D.
+Từ chối thực hiện giao dịch mua bán hàng và phát ra âm thanh cảnh báo lỗi định dạng dữ liệu.
+45
+Điều kiện nào dẫn đến hành động hệ thống in thông báo "membership gives discount" lên hóa đơn?
+
+— Bỏ qua
+A.
+Khi người mua hàng đã đăng ký thẻ thành viên và giá trị đơn hàng vượt ngưỡng 100 Euro.
+B.
+Khi người mua hàng chưa có thẻ thành viên và giá trị đơn hàng cũng vượt ngưỡng 100 Euro.
+C.
+Khi người mua không phải là thành viên (F) và giá trị mua hàng nhỏ hơn hoặc bằng 100 Euro (T).
+Đáp án đúng
+D.
+Khi người mua hàng cố tình nhập ký tự chữ cái vào ô nhập liệu số lượng mặt hàng cần mua.
+46
+Trong bài toán thiết kế bảng quyết định cho ATM, các điều kiện ràng buộc cốt lõi bao gồm gì?
+
+— Bỏ qua
+A.
+Số tiền trong tài khoản phải lớn hơn số tiền cần rút và loại thẻ ATM có phải thẻ ghi nợ.
+Đáp án đúng
+B.
+Người rút tiền phải nhập đúng mã PIN bảo mật và thực hiện giao dịch tại cây ATM nội mạng.
+C.
+Số tiền cần rút phải là số chẵn hoàn toàn và nhỏ hơn hạn mức rút tiền tối đa trong một ngày.
+D.
+Hệ thống máy rút tiền tự động ATM phải có kết nối đường truyền internet tốc độ cao ổn định.
+47
+Quy tắc thiết lập bảng quyết định quy định nếu hệ thống chức năng có n điều kiện logic đầu vào thì bảng ban đầu sẽ có bao nhiêu cột trường hợp?
+
+— Bỏ qua
+A.
+Sẽ có số lượng trường hợp được tính toán cố định bằng hằng số nhân hệ số là 4n trường hợp.
+B.
+Sẽ có số lượng trường hợp được tính toán theo bình phương chỉ số điều kiện là n2 trường hợp.
+C.
+Sẽ có số lượng cột trường hợp được tính theo công thức lũy thừa tương ứng là 2n trường hợp.
+Đáp án đúng
+D.
+Sẽ có số lượng cột trường hợp được tính bằng tổng chỉ số điều kiện cộng thêm hai đơn vị.
+48
+Cấu trúc kỹ thuật "Sơ đồ trạng thái" (State Transition) trong kiểm thừ hộp đen dựa vào yếu tố nào?
+
+— Bỏ qua
+A.
+Dựa trên việc phân tích mối quan hệ giao tiếp dữ liệu giữa các hàm lập trình của một module.
+B.
+Kiểm thử dựa vào trạng thái hệ thống, sự kiện kích hoạt đầu vào và các phép chuyển đổi.
+Đáp án đúng
+C.
+Dựa trên việc kiểm tra độ phủ của toàn bộ cấu trúc các vòng lặp câu lệnh điều kiện trong code.
+D.
+Dựa trên bảng biểu theo dõi tiến độ sửa lỗi hàng ngày của các nhân sự kỹ sư kiểm thử viên.
+49
+Một phép chuyển đổi (Transition) đầy đủ trong sơ đồ trạng thái bắt buộc phải cấu thành từ các thành phần nào?
+
+— Bỏ qua
+A.
+Trạng thái nguồn, trạng thái đích, sự kiện dữ liệu vào và hành vi hệ thống kết quả đầu ra.
+Đáp án đúng
+B.
+Tên của ca kiểm thử đơn vị, mã phân tích đặc tả yêu cầu và thời gian thực hiện đo bằng phút.
+C.
+Địa chỉ IP của máy chủ lưu trữ, mật khẩu tài khoản quản trị và sơ đồ mạch điện hệ thống.
+D.
+Dòng lệnh bắt đầu khối lệnh thực thi, dòng lệnh kết thúc và tên của ngoại lệ hệ thống ném ra.
+50
+Dựa trên sơ đồ trạng thái mô phỏng (item 2.4), khi hệ thống đang ở trạng thái nguồn là S1 và nhận sự kiện đầu vào là mã 12, trạng thái đích (End state) và kết quả đầu ra (Expected output) lần lượt là gì?
+
+— Bỏ qua
+A.
+Trạng thái đích chuyển sang nút S2 và kết quả đầu ra hiển thị thông điệp mã hiệu là O1.
+B.
+Trạng thái đích quay trở lại nút S1 và kết quả đầu ra hiển thị thông điệp mã hiệu là O3.
+C.
+Trạng thái đích chuyển sang nút S3 và kết quả đầu ra hiển thị thông điệp mã hiệu là O2.
+Đáp án đúng
+D.
+Trạng thái đích giữ nguyên tại nút S1 và kết quả đầu ra hiển thị thông điệp mã hiệu là O1.
